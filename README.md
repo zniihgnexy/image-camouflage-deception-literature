@@ -5,19 +5,33 @@
 图像**隐真**（隐藏真目标）与**示假**（伪造假目标）技术的 arXiv 文献集，按 11 个主题分类整理，
 每篇附一句话说明它在技术体系中的位置。
 
-## 快速开始
-
-本仓库**不包含 PDF 文件**（约 1.8GB，且 arXiv 默认许可不授予第三方再分发权）。
-运行下面的脚本即可从 arXiv 官方重建完整文献库：
+## 快速开始（两条命令拿到全部 177 篇）
 
 ```bash
 git clone https://github.com/zniihgnexy/image-camouflage-deception-literature.git
-cd image-camouflage-deception-literature
-./download_papers.sh          # 下载全部 177 篇到对应分类目录
+cd image-camouflage-deception-literature && ./download_papers.sh
 ```
 
-脚本特性：断点续传（已存在的跳过）、失败自动重试 3 次、遵守 arXiv 速率限制（每篇间隔 1 秒）。
-完整下载约需 15-20 分钟。
+跑完即得到与原始整理者**完全一致**的文献库：177 篇 PDF，按 11 个主题分目录，
+文件名统一为 `arXivID_论文标题.pdf`。约 1.8GB，6 并发下约 5-10 分钟。
+
+本仓库**不含 PDF**：一是约 1.8GB 超出 GitHub 合理体积，二是 arXiv 的
+perpetual non-exclusive license 不授予第三方再分发权。脚本从 arXiv 官方拉取，
+既合规也保证拿到的是最新版本。
+
+### 脚本用法
+
+| 命令 | 作用 |
+|---|---|
+| `./download_papers.sh` | 下载全部（默认 4 并发） |
+| `./download_papers.sh -j 8` | 提高到 8 并发（请勿更高，避免被 arXiv 限流） |
+| `./download_papers.sh -o ~/papers` | 下载到指定目录 |
+| `./download_papers.sh --verify` | 只校验完整性，不下载 |
+| `./download_papers.sh -h` | 查看帮助 |
+
+- **可重复运行**：已下载的自动跳过，只补缺失项。中途断网直接重跑即可续传。
+- **失败自动重试** 3 次，并校验每个文件确为完整 PDF（>10KB 且以 `%PDF` 开头）。
+- **依赖**：`python3` + `curl`（macOS / Linux 自带）。Windows 请在 Git Bash 或 WSL 中运行。
 
 ## 仓库文件
 
@@ -27,7 +41,7 @@ cd image-camouflage-deception-literature
 | `papers.json` | 177 篇结构化元数据（ID / 标题 / 作者 / 日期 / 分类 / URL） |
 | `references.bib` | BibTeX 条目，可直接 `\input` 到论文 |
 | `search_queries.md` | 全部 40 条 arXiv 检索式，便于复现与增量更新 |
-| `download_papers.sh` | 一键下载全部 PDF |
+| `download_papers.sh` | 一键重建 PDF 文献库 |
 
 ## 术语对照
 

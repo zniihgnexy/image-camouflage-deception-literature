@@ -120,12 +120,23 @@ exit 0
 LOG="$(mktemp)"
 trap 'rm -f "$TASKS" "$LOG"' EXIT
 
-# 后台进度显示
-( while [ -f "$LOG" ]; do
-    n=$(wc -l < "$LOG" 2>/dev/null | tr -d " ")
-    printf "\r进度: %s/%s  " "${n:-0}" "$TOTAL"
-    sleep 2
-  done ) 2>/dev/null &
+# 后台进度显示（仅在交互终端；重定向到文件时改为每 20 篇打一行，避免刷屏）
+if [ -t 1 ]; then
+  ( while [ -f "$LOG" ]; do
+      n=$(wc -l < "$LOG" 2>/dev/null | tr -d " ")
+      printf "\r进度: %s/%s  " "${n:-0}" "$TOTAL"
+      sleep 2
+    done ) 2>/dev/null &
+else
+  ( last=0
+    while [ -f "$LOG" ]; do
+      n=$(wc -l < "$LOG" 2>/dev/null | tr -d " "); n=${n:-0}
+      if [ "$n" -ge $((last + 20)) ]; then
+        echo "进度: $n/$TOTAL"; last=$n
+      fi
+      sleep 5
+    done ) 2>/dev/null &
+fi
 PROGRESS_PID=$!
 
 tr '\t' '\n' < "$TASKS" \
@@ -134,7 +145,7 @@ tr '\t' '\n' < "$TASKS" \
 
 kill "$PROGRESS_PID" 2>/dev/null || true
 wait "$PROGRESS_PID" 2>/dev/null || true
-printf "\r%*s\r" 40 ""
+[ -t 1 ] && printf "\r%*s\r" 40 "" || true
 
 ok=$(grep -c '^OK'   "$LOG" 2>/dev/null | tr -d ' \n' || true); ok=${ok:-0}
 skip=$(grep -c '^SKIP' "$LOG" 2>/dev/null | tr -d ' \n' || true); skip=${skip:-0}
