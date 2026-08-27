@@ -1,0 +1,9 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+本许可仅适用于本仓库中的**整理成果**：README.md 的分类体系与评注、
+papers.json、references.bib、search_queries.md 以及 download_papers.sh。
+
+被索引的论文本身版权归各自作者与出版方所有，其许可条款见各论文的 arXiv 页面。
+本仓库不分发论文 PDF，仅提供指向 arXiv 官方的链接与下载脚本。
+
+完整许可文本: https://creativecommons.org/licenses/by/4.0/legalcode

@@ -1,0 +1,4 @@
+# PDF 不入库：体积约 1.8GB，且 arXiv 默认许可不授予第三方再分发权。
+# 运行 ./download_papers.sh 可从 arXiv 官方重建完整文献库。
+*.pdf
+.DS_Store

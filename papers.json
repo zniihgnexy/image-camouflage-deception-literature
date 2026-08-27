@@ -1,0 +1,3579 @@
+[
+ {
+  "category": "01_综述_Surveys",
+  "arxiv_id": "2209.15179",
+  "title": "Physical Adversarial Attack meets Computer Vision: A Decade Survey",
+  "authors": [
+   "Hui Wei",
+   "Hao Tang",
+   "Xuemei Jia",
+   "Zhixiang Wang",
+   "Hanxun Yu",
+   "Zhubo Li",
+   "Shin'ichi Satoh",
+   "Luc Van Gool",
+   "Zheng Wang"
+  ],
+  "published": "2022-09-30",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2209.15179",
+  "pdf_url": "https://arxiv.org/pdf/2209.15179",
+  "filename": "2209.15179_Physical_Adversarial_Attack_meets_Computer_Vision_A_Decade_Survey.pdf"
+ },
+ {
+  "category": "01_综述_Surveys",
+  "arxiv_id": "2209.14262",
+  "title": "A Survey on Physical Adversarial Attack in Computer Vision",
+  "authors": [
+   "Donghua Wang",
+   "Wen Yao",
+   "Tingsong Jiang",
+   "Guijian Tang",
+   "Xiaoqian Chen"
+  ],
+  "published": "2022-09-28",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2209.14262",
+  "pdf_url": "https://arxiv.org/pdf/2209.14262",
+  "filename": "2209.14262_A_Survey_on_Physical_Adversarial_Attack_in_Computer_Vision.pdf"
+ },
+ {
+  "category": "01_综述_Surveys",
+  "arxiv_id": "2311.01473",
+  "title": "Adversarial Examples in the Physical World: A Survey",
+  "authors": [
+   "Jiakai Wang",
+   "Xianglong Liu",
+   "Jin Hu",
+   "Donghua Wang",
+   "Siyang Wu",
+   "Tingsong Jiang",
+   "Yuanfang Guo",
+   "Aishan Liu",
+   "Jiantao Zhou"
+  ],
+  "published": "2023-11-01",
+  "categories": [
+   "cs.CV",
+   "cs.AI",
+   "cs.LG"
+  ],
+  "abs_url": "https://arxiv.org/abs/2311.01473",
+  "pdf_url": "https://arxiv.org/pdf/2311.01473",
+  "filename": "2311.01473_Adversarial_Examples_in_the_Physical_World_A_Survey.pdf"
+ },
+ {
+  "category": "01_综述_Surveys",
+  "arxiv_id": "2305.01074",
+  "title": "Physical Adversarial Attacks for Surveillance: A Survey",
+  "authors": [
+   "Kien Nguyen",
+   "Tharindu Fernando",
+   "Clinton Fookes",
+   "Sridha Sridharan"
+  ],
+  "published": "2023-05-01",
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "abs_url": "https://arxiv.org/abs/2305.01074",
+  "pdf_url": "https://arxiv.org/pdf/2305.01074",
+  "filename": "2305.01074_Physical_Adversarial_Attacks_for_Surveillance_A_Survey.pdf"
+ },
+ {
+  "category": "01_综述_Surveys",
+  "arxiv_id": "2308.06173",
+  "title": "Physical Adversarial Attacks For Camera-based Smart Systems: Current Trends, Categorization, Applications, Research Challenges, and Future Outlook",
+  "authors": [
+   "Amira Guesmi",
+   "Muhammad Abdullah Hanif",
+   "Bassem Ouni",
+   "Muhammed Shafique"
+  ],
+  "published": "2023-08-11",
+  "categories": [
+   "cs.CR",
+   "cs.AI",
+   "cs.CV",
+   "cs.LG",
+   "cs.RO"
+  ],
+  "abs_url": "https://arxiv.org/abs/2308.06173",
+  "pdf_url": "https://arxiv.org/pdf/2308.06173",
+  "filename": "2308.06173_Physical_Adversarial_Attacks_For_Camera_based_Smart_Systems_Current_Tr.pdf"
+ },
+ {
+  "category": "01_综述_Surveys",
+  "arxiv_id": "2211.01671",
+  "title": "Visual Adversarial Attacks and Defenses in the Physical World: A Survey",
+  "authors": [
+   "Xingxing Wei",
+   "Bangzheng Pu",
+   "Shiji Zhao",
+   "Jiefan Lu",
+   "Baoyuan Wu"
+  ],
+  "published": "2022-11-03",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2211.01671",
+  "pdf_url": "https://arxiv.org/pdf/2211.01671",
+  "filename": "2211.01671_Visual_Adversarial_Attacks_and_Defenses_in_the_Physical_World_A_Survey.pdf"
+ },
+ {
+  "category": "01_综述_Surveys",
+  "arxiv_id": "2411.09749",
+  "title": "RenderBender: A Survey on Adversarial Attacks Using Differentiable Rendering",
+  "authors": [
+   "Matthew Hull",
+   "Haoran Wang",
+   "Matthew Lau",
+   "Alec Helbling",
+   "Mansi Phute",
+   "Chao Zhang",
+   "Zsolt Kira",
+   "Willian Lunardi",
+   "Martin Andreoni",
+   "Wenke Lee",
+   "Polo Chau"
+  ],
+  "published": "2024-11-14",
+  "categories": [
+   "cs.LG",
+   "cs.CR",
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2411.09749",
+  "pdf_url": "https://arxiv.org/pdf/2411.09749",
+  "filename": "2411.09749_RenderBender_A_Survey_on_Adversarial_Attacks_Using_Differentiable_Rend.pdf"
+ },
+ {
+  "category": "01_综述_Surveys",
+  "arxiv_id": "2212.09360",
+  "title": "AI Security for Geoscience and Remote Sensing: Challenges and Future Trends",
+  "authors": [
+   "Yonghao Xu",
+   "Tao Bai",
+   "Weikang Yu",
+   "Shizhen Chang",
+   "Peter M. Atkinson",
+   "Pedram Ghamisi"
+  ],
+  "published": "2022-12-19",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2212.09360",
+  "pdf_url": "https://arxiv.org/pdf/2212.09360",
+  "filename": "2212.09360_AI_Security_for_Geoscience_and_Remote_Sensing_Challenges_and_Future_Tr.pdf"
+ },
+ {
+  "category": "01_综述_Surveys",
+  "arxiv_id": "2408.14562",
+  "title": "A Survey of Camouflaged Object Detection and Beyond",
+  "authors": [
+   "Fengyang Xiao",
+   "Sujie Hu",
+   "Yuqi Shen",
+   "Chengyu Fang",
+   "Jinfa Huang",
+   "Chunming He",
+   "Longxiang Tang",
+   "Ziyun Yang",
+   "Xiu Li"
+  ],
+  "published": "2024-08-26",
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "abs_url": "https://arxiv.org/abs/2408.14562",
+  "pdf_url": "https://arxiv.org/pdf/2408.14562",
+  "filename": "2408.14562_A_Survey_of_Camouflaged_Object_Detection_and_Beyond.pdf"
+ },
+ {
+  "category": "01_综述_Surveys",
+  "arxiv_id": "2012.13581",
+  "title": "Camouflaged Object Detection and Tracking: A Survey",
+  "authors": [
+   "Ajoy Mondal"
+  ],
+  "published": "2020-12-25",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2012.13581",
+  "pdf_url": "https://arxiv.org/pdf/2012.13581",
+  "filename": "2012.13581_Camouflaged_Object_Detection_and_Tracking_A_Survey.pdf"
+ },
+ {
+  "category": "01_综述_Surveys",
+  "arxiv_id": "2309.03899",
+  "title": "The Making and Breaking of Camouflage",
+  "authors": [
+   "Hala Lamdouar",
+   "Weidi Xie",
+   "Andrew Zisserman"
+  ],
+  "published": "2023-09-07",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2309.03899",
+  "pdf_url": "https://arxiv.org/pdf/2309.03899",
+  "filename": "2309.03899_The_Making_and_Breaking_of_Camouflage.pdf"
+ },
+ {
+  "category": "01_综述_Surveys",
+  "arxiv_id": "2403.17881",
+  "title": "Deepfake Generation and Detection: A Benchmark and Survey",
+  "authors": [
+   "Gan Pei",
+   "Jiangning Zhang",
+   "Menghan Hu",
+   "Zhenyu Zhang",
+   "Chengjie Wang",
+   "Yunsheng Wu",
+   "Guangtao Zhai",
+   "Jian Yang",
+   "Dacheng Tao"
+  ],
+  "published": "2024-03-26",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2403.17881",
+  "pdf_url": "https://arxiv.org/pdf/2403.17881",
+  "filename": "2403.17881_Deepfake_Generation_and_Detection_A_Benchmark_and_Survey.pdf"
+ },
+ {
+  "category": "01_综述_Surveys",
+  "arxiv_id": "2411.19537",
+  "title": "Deepfake Media Generation and Detection in the Generative AI Era: A Survey and Outlook",
+  "authors": [
+   "Florinel-Alin Croitoru",
+   "Andrei-Iulian Hiji",
+   "Vlad Hondru",
+   "Nicolae Catalin Ristea",
+   "Paul Irofti",
+   "Marius Popescu",
+   "Cristian Rusu",
+   "Radu Tudor Ionescu",
+   "Fahad Shahbaz Khan",
+   "Mubarak Shah"
+  ],
+  "published": "2024-11-29",
+  "categories": [
+   "cs.CV",
+   "cs.AI",
+   "cs.LG",
+   "cs.MM",
+   "cs.SD",
+   "eess.AS"
+  ],
+  "abs_url": "https://arxiv.org/abs/2411.19537",
+  "pdf_url": "https://arxiv.org/pdf/2411.19537",
+  "filename": "2411.19537_Deepfake_Media_Generation_and_Detection_in_the_Generative_AI_Era_A_Sur.pdf"
+ },
+ {
+  "category": "01_综述_Surveys",
+  "arxiv_id": "2209.08984",
+  "title": "An Overview on the Generation and Detection of Synthetic and Manipulated Satellite Images",
+  "authors": [
+   "Lydia Abady",
+   "Edoardo Daniele Cannas",
+   "Paolo Bestagini",
+   "Benedetta Tondi",
+   "Stefano Tubaro",
+   "Mauro Barni"
+  ],
+  "published": "2022-09-19",
+  "categories": [
+   "cs.CV",
+   "eess.IV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2209.08984",
+  "pdf_url": "https://arxiv.org/pdf/2209.08984",
+  "filename": "2209.08984_An_Overview_on_the_Generation_and_Detection_of_Synthetic_and_Manipulat.pdf"
+ },
+ {
+  "category": "02_隐真_车辆对抗伪装_VehicleCamouflage",
+  "arxiv_id": "1909.04326",
+  "title": "Universal Physical Camouflage Attacks on Object Detectors",
+  "authors": [
+   "Lifeng Huang",
+   "Chengying Gao",
+   "Yuyin Zhou",
+   "Cihang Xie",
+   "Alan Yuille",
+   "Changqing Zou",
+   "Ning Liu"
+  ],
+  "published": "2019-09-10",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/1909.04326",
+  "pdf_url": "https://arxiv.org/pdf/1909.04326",
+  "filename": "1909.04326_Universal_Physical_Camouflage_Attacks_on_Object_Detectors.pdf"
+ },
+ {
+  "category": "02_隐真_车辆对抗伪装_VehicleCamouflage",
+  "arxiv_id": "2103.01050",
+  "title": "Dual Attention Suppression Attack: Generate Adversarial Camouflage in Physical World",
+  "authors": [
+   "Jiakai Wang",
+   "Aishan Liu",
+   "Zixin Yin",
+   "Shunchang Liu",
+   "Shiyu Tang",
+   "Xianglong Liu"
+  ],
+  "published": "2021-03-01",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2103.01050",
+  "pdf_url": "https://arxiv.org/pdf/2103.01050",
+  "filename": "2103.01050_Dual_Attention_Suppression_Attack_Generate_Adversarial_Camouflage_in_P.pdf"
+ },
+ {
+  "category": "02_隐真_车辆对抗伪装_VehicleCamouflage",
+  "arxiv_id": "2109.07193",
+  "title": "FCA: Learning a 3D Full-coverage Vehicle Camouflage for Multi-view Physical Adversarial Attack",
+  "authors": [
+   "Donghua Wang",
+   "Tingsong Jiang",
+   "Jialiang Sun",
+   "Weien Zhou",
+   "Xiaoya Zhang",
+   "Zhiqiang Gong",
+   "Wen Yao",
+   "Xiaoqian Chen"
+  ],
+  "published": "2021-09-15",
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "abs_url": "https://arxiv.org/abs/2109.07193",
+  "pdf_url": "https://arxiv.org/pdf/2109.07193",
+  "filename": "2109.07193_FCA_Learning_a_3D_Full_coverage_Vehicle_Camouflage_for_Multi_view_Phys.pdf"
+ },
+ {
+  "category": "02_隐真_车辆对抗伪装_VehicleCamouflage",
+  "arxiv_id": "2203.09831",
+  "title": "DTA: Physical Camouflage Attacks using Differentiable Transformation Network",
+  "authors": [
+   "Naufal Suryanto",
+   "Yongsu Kim",
+   "Hyoeun Kang",
+   "Harashta Tatimma Larasati",
+   "Youngyeo Yun",
+   "Thi-Thu-Huong Le",
+   "Hunmin Yang",
+   "Se-Yoon Oh",
+   "Howon Kim"
+  ],
+  "published": "2022-03-18",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2203.09831",
+  "pdf_url": "https://arxiv.org/pdf/2203.09831",
+  "filename": "2203.09831_DTA_Physical_Camouflage_Attacks_using_Differentiable_Transformation_Ne.pdf"
+ },
+ {
+  "category": "02_隐真_车辆对抗伪装_VehicleCamouflage",
+  "arxiv_id": "2308.07009",
+  "title": "ACTIVE: Towards Highly Transferable 3D Physical Camouflage for Universal and Robust Vehicle Evasion",
+  "authors": [
+   "Naufal Suryanto",
+   "Yongsu Kim",
+   "Harashta Tatimma Larasati",
+   "Hyoeun Kang",
+   "Thi-Thu-Huong Le",
+   "Yoonyoung Hong",
+   "Hunmin Yang",
+   "Se-Yoon Oh",
+   "Howon Kim"
+  ],
+  "published": "2023-08-14",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2308.07009",
+  "pdf_url": "https://arxiv.org/pdf/2308.07009",
+  "filename": "2308.07009_ACTIVE_Towards_Highly_Transferable_3D_Physical_Camouflage_for_Universa.pdf"
+ },
+ {
+  "category": "02_隐真_车辆对抗伪装_VehicleCamouflage",
+  "arxiv_id": "2402.15853",
+  "title": "RAUCA: A Novel Physical Adversarial Attack on Vehicle Detectors via Robust and Accurate Camouflage Generation",
+  "authors": [
+   "Jiawei Zhou",
+   "Linye Lyu",
+   "Daojing He",
+   "Yu Li"
+  ],
+  "published": "2024-02-24",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2402.15853",
+  "pdf_url": "https://arxiv.org/pdf/2402.15853",
+  "filename": "2402.15853_RAUCA_A_Novel_Physical_Adversarial_Attack_on_Vehicle_Detectors_via_Rob.pdf"
+ },
+ {
+  "category": "02_隐真_车辆对抗伪装_VehicleCamouflage",
+  "arxiv_id": "2411.10029",
+  "title": "Toward Robust and Accurate Adversarial Camouflage Generation against Vehicle Detectors",
+  "authors": [
+   "Jiawei Zhou",
+   "Linye Lyu",
+   "Daojing He",
+   "Yu Li"
+  ],
+  "published": "2024-11-15",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2411.10029",
+  "pdf_url": "https://arxiv.org/pdf/2411.10029",
+  "filename": "2411.10029_Toward_Robust_and_Accurate_Adversarial_Camouflage_Generation_against_V.pdf"
+ },
+ {
+  "category": "02_隐真_车辆对抗伪装_VehicleCamouflage",
+  "arxiv_id": "2409.17963",
+  "title": "CNCA: Toward Customizable and Natural Generation of Adversarial Camouflage for Vehicle Detectors",
+  "authors": [
+   "Linye Lyu",
+   "Jiawei Zhou",
+   "Daojing He",
+   "Yu Li"
+  ],
+  "published": "2024-09-26",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2409.17963",
+  "pdf_url": "https://arxiv.org/pdf/2409.17963",
+  "filename": "2409.17963_CNCA_Toward_Customizable_and_Natural_Generation_of_Adversarial_Camoufl.pdf"
+ },
+ {
+  "category": "02_隐真_车辆对抗伪装_VehicleCamouflage",
+  "arxiv_id": "2410.21443",
+  "title": "TACO: Adversarial Camouflage Optimization on Trucks to Fool Object Detectors",
+  "authors": [
+   "Adonisz Dimitriu",
+   "Tamás Michaletzky",
+   "Viktor Remeli"
+  ],
+  "published": "2024-10-28",
+  "categories": [
+   "cs.CV",
+   "cs.AI",
+   "cs.LG"
+  ],
+  "abs_url": "https://arxiv.org/abs/2410.21443",
+  "pdf_url": "https://arxiv.org/pdf/2410.21443",
+  "filename": "2410.21443_TACO_Adversarial_Camouflage_Optimization_on_Trucks_to_Fool_Object_Dete.pdf"
+ },
+ {
+  "category": "02_隐真_车辆对抗伪装_VehicleCamouflage",
+  "arxiv_id": "2508.05414",
+  "title": "Physical Adversarial Camouflage through Gradient Calibration and Regularization",
+  "authors": [
+   "Jiawei Liang",
+   "Siyuan Liang",
+   "Jianjie Huang",
+   "Chenxi Si",
+   "Ming Zhang",
+   "Xiaochun Cao"
+  ],
+  "published": "2025-08-07",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2508.05414",
+  "pdf_url": "https://arxiv.org/pdf/2508.05414",
+  "filename": "2508.05414_Physical_Adversarial_Camouflage_through_Gradient_Calibration_and_Regul.pdf"
+ },
+ {
+  "category": "02_隐真_车辆对抗伪装_VehicleCamouflage",
+  "arxiv_id": "2507.01367",
+  "title": "3D Gaussian Splatting Driven Multi-View Robust Physical Adversarial Camouflage Generation",
+  "authors": [
+   "Tianrui Lou",
+   "Xiaojun Jia",
+   "Siyuan Liang",
+   "Jiawei Liang",
+   "Ming Zhang",
+   "Yanjun Xiao",
+   "Xiaochun Cao"
+  ],
+  "published": "2025-07-02",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2507.01367",
+  "pdf_url": "https://arxiv.org/pdf/2507.01367",
+  "filename": "2507.01367_3D_Gaussian_Splatting_Driven_Multi_View_Robust_Physical_Adversarial_Ca.pdf"
+ },
+ {
+  "category": "02_隐真_车辆对抗伪装_VehicleCamouflage",
+  "arxiv_id": "2603.26067",
+  "title": "R-PGA: Robust Physical Adversarial Camouflage Generation via Relightable 3D Gaussian Splatting",
+  "authors": [
+   "Tianrui Lou",
+   "Siyuan Liang",
+   "Jiawei Liang",
+   "Yuze Gao",
+   "Xiaochun Cao"
+  ],
+  "published": "2026-03-27",
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "abs_url": "https://arxiv.org/abs/2603.26067",
+  "pdf_url": "https://arxiv.org/pdf/2603.26067",
+  "filename": "2603.26067_R_PGA_Robust_Physical_Adversarial_Camouflage_Generation_via_Relightabl.pdf"
+ },
+ {
+  "category": "02_隐真_车辆对抗伪装_VehicleCamouflage",
+  "arxiv_id": "2606.19736",
+  "title": "VFACamou: View-Fused Adversarial Camouflage for Environment-Adaptive Physical Evasion",
+  "authors": [
+   "Shihui Yan",
+   "Hu Liu",
+   "Junyu Shi",
+   "Zihui Zhu",
+   "Ziqi Zhou",
+   "Yufei Song",
+   "Youming Geng",
+   "Minghui Li",
+   "Shengshan Hu"
+  ],
+  "published": "2026-06-18",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2606.19736",
+  "pdf_url": "https://arxiv.org/pdf/2606.19736",
+  "filename": "2606.19736_VFACamou_View_Fused_Adversarial_Camouflage_for_Environment_Adaptive_Ph.pdf"
+ },
+ {
+  "category": "02_隐真_车辆对抗伪装_VehicleCamouflage",
+  "arxiv_id": "2606.17711",
+  "title": "Structured Adversarial Camouflage via Voronoi Diagrams",
+  "authors": [
+   "Jens Bayer",
+   "Stefan Becker",
+   "David Münch",
+   "Michael Arens",
+   "Jürgen Beyerer"
+  ],
+  "published": "2026-06-16",
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "abs_url": "https://arxiv.org/abs/2606.17711",
+  "pdf_url": "https://arxiv.org/pdf/2606.17711",
+  "filename": "2606.17711_Structured_Adversarial_Camouflage_via_Voronoi_Diagrams.pdf"
+ },
+ {
+  "category": "02_隐真_车辆对抗伪装_VehicleCamouflage",
+  "arxiv_id": "2402.13575",
+  "title": "Flexible Physical Camouflage Generation Based on a Differential Approach",
+  "authors": [
+   "Yang Li",
+   "Wenyi Tan",
+   "Tingrui Wang",
+   "Xinkai Liang",
+   "Quan Pan"
+  ],
+  "published": "2024-02-21",
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "abs_url": "https://arxiv.org/abs/2402.13575",
+  "pdf_url": "https://arxiv.org/pdf/2402.13575",
+  "filename": "2402.13575_Flexible_Physical_Camouflage_Generation_Based_on_a_Differential_Approa.pdf"
+ },
+ {
+  "category": "02_隐真_车辆对抗伪装_VehicleCamouflage",
+  "arxiv_id": "2007.16118",
+  "title": "Physical Adversarial Attack on Vehicle Detector in the Carla Simulator",
+  "authors": [
+   "Tong Wu",
+   "Xuefei Ning",
+   "Wenshuo Li",
+   "Ranran Huang",
+   "Huazhong Yang",
+   "Yu Wang"
+  ],
+  "published": "2020-07-31",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2007.16118",
+  "pdf_url": "https://arxiv.org/pdf/2007.16118",
+  "filename": "2007.16118_Physical_Adversarial_Attack_on_Vehicle_Detector_in_the_Carla_Simulator.pdf"
+ },
+ {
+  "category": "02_隐真_车辆对抗伪装_VehicleCamouflage",
+  "arxiv_id": "2109.00124",
+  "title": "Learning Coated Adversarial Camouflages for Object Detectors",
+  "authors": [
+   "Yexin Duan",
+   "Jialin Chen",
+   "Xingyu Zhou",
+   "Junhua Zou",
+   "Zhengyun He",
+   "Jin Zhang",
+   "Wu Zhang",
+   "Zhisong Pan"
+  ],
+  "published": "2021-09-01",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2109.00124",
+  "pdf_url": "https://arxiv.org/pdf/2109.00124",
+  "filename": "2109.00124_Learning_Coated_Adversarial_Camouflages_for_Object_Detectors.pdf"
+ },
+ {
+  "category": "02_隐真_车辆对抗伪装_VehicleCamouflage",
+  "arxiv_id": "2210.08870",
+  "title": "Differential Evolution based Dual Adversarial Camouflage: Fooling Human Eyes and Object Detectors",
+  "authors": [
+   "Jialiang Sun",
+   "Tingsong Jiang",
+   "Wen Yao",
+   "Donghua Wang",
+   "Xiaoqian Chen"
+  ],
+  "published": "2022-10-17",
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "abs_url": "https://arxiv.org/abs/2210.08870",
+  "pdf_url": "https://arxiv.org/pdf/2210.08870",
+  "filename": "2210.08870_Differential_Evolution_based_Dual_Adversarial_Camouflage_Fooling_Human.pdf"
+ },
+ {
+  "category": "02_隐真_车辆对抗伪装_VehicleCamouflage",
+  "arxiv_id": "2603.19456",
+  "title": "In-the-Wild Camouflage Attack on Vehicle Detectors through Controllable Image Editing",
+  "authors": [
+   "Xiao Fang",
+   "Yiming Gong",
+   "Stanislav Panev",
+   "Celso de Melo",
+   "Shuowen Hu",
+   "Shayok Chakraborty",
+   "Fernando De la Torre"
+  ],
+  "published": "2026-03-19",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2603.19456",
+  "pdf_url": "https://arxiv.org/pdf/2603.19456",
+  "filename": "2603.19456_In_the_Wild_Camouflage_Attack_on_Vehicle_Detectors_through_Controllabl.pdf"
+ },
+ {
+  "category": "02_隐真_车辆对抗伪装_VehicleCamouflage",
+  "arxiv_id": "2505.04662",
+  "title": "Crafting Physical Adversarial Examples by Combining Differentiable and Physically Based Renders",
+  "authors": [
+   "Yuqiu Liu",
+   "Huanqian Yan",
+   "Xiaopei Zhu",
+   "Xiaolin Hu",
+   "Liang Tang",
+   "Hang Su",
+   "Chen Lv"
+  ],
+  "published": "2025-05-07",
+  "categories": [
+   "cs.GR"
+  ],
+  "abs_url": "https://arxiv.org/abs/2505.04662",
+  "pdf_url": "https://arxiv.org/pdf/2505.04662",
+  "filename": "2505.04662_Crafting_Physical_Adversarial_Examples_by_Combining_Differentiable_and.pdf"
+ },
+ {
+  "category": "02_隐真_车辆对抗伪装_VehicleCamouflage",
+  "arxiv_id": "2003.08757",
+  "title": "Adversarial Camouflage: Hiding Physical-World Attacks with Natural Styles",
+  "authors": [
+   "Ranjie Duan",
+   "Xingjun Ma",
+   "Yisen Wang",
+   "James Bailey",
+   "A. K. Qin",
+   "Yun Yang"
+  ],
+  "published": "2020-03-08",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2003.08757",
+  "pdf_url": "https://arxiv.org/pdf/2003.08757",
+  "filename": "2003.08757_Adversarial_Camouflage_Hiding_Physical_World_Attacks_with_Natural_Styl.pdf"
+ },
+ {
+  "category": "03_隐真_人员服装与贴片_PersonClothingPatch",
+  "arxiv_id": "1712.09665",
+  "title": "Adversarial Patch",
+  "authors": [
+   "Tom B. Brown",
+   "Dandelion Mané",
+   "Aurko Roy",
+   "Martín Abadi",
+   "Justin Gilmer"
+  ],
+  "published": "2017-12-27",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/1712.09665",
+  "pdf_url": "https://arxiv.org/pdf/1712.09665",
+  "filename": "1712.09665_Adversarial_Patch.pdf"
+ },
+ {
+  "category": "03_隐真_人员服装与贴片_PersonClothingPatch",
+  "arxiv_id": "1910.11099",
+  "title": "Adversarial T-shirt! Evading Person Detectors in A Physical World",
+  "authors": [
+   "Kaidi Xu",
+   "Gaoyuan Zhang",
+   "Sijia Liu",
+   "Quanfu Fan",
+   "Mengshu Sun",
+   "Hongge Chen",
+   "Pin-Yu Chen",
+   "Yanzhi Wang",
+   "Xue Lin"
+  ],
+  "published": "2019-10-18",
+  "categories": [
+   "cs.CV",
+   "cs.AI",
+   "cs.LG"
+  ],
+  "abs_url": "https://arxiv.org/abs/1910.11099",
+  "pdf_url": "https://arxiv.org/pdf/1910.11099",
+  "filename": "1910.11099_Adversarial_T_shirt_Evading_Person_Detectors_in_A_Physical_World.pdf"
+ },
+ {
+  "category": "03_隐真_人员服装与贴片_PersonClothingPatch",
+  "arxiv_id": "1910.14667",
+  "title": "Making an Invisibility Cloak: Real World Adversarial Attacks on Object Detectors",
+  "authors": [
+   "Zuxuan Wu",
+   "Ser-Nam Lim",
+   "Larry Davis",
+   "Tom Goldstein"
+  ],
+  "published": "2019-10-31",
+  "categories": [
+   "cs.CV",
+   "cs.CR",
+   "cs.LG",
+   "math.OC"
+  ],
+  "abs_url": "https://arxiv.org/abs/1910.14667",
+  "pdf_url": "https://arxiv.org/pdf/1910.14667",
+  "filename": "1910.14667_Making_an_Invisibility_Cloak_Real_World_Adversarial_Attacks_on_Object_.pdf"
+ },
+ {
+  "category": "03_隐真_人员服装与贴片_PersonClothingPatch",
+  "arxiv_id": "2011.13705",
+  "title": "3D Invisible Cloak",
+  "authors": [
+   "Mingfu Xue",
+   "Can He",
+   "Zhiyu Wu",
+   "Jian Wang",
+   "Zhe Liu",
+   "Weiqiang Liu"
+  ],
+  "published": "2020-11-27",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2011.13705",
+  "pdf_url": "https://arxiv.org/pdf/2011.13705",
+  "filename": "2011.13705_3D_Invisible_Cloak.pdf"
+ },
+ {
+  "category": "03_隐真_人员服装与贴片_PersonClothingPatch",
+  "arxiv_id": "2104.11101",
+  "title": "Learning Transferable 3D Adversarial Cloaks for Deep Trained Detectors",
+  "authors": [
+   "Arman Maesumi",
+   "Mingkang Zhu",
+   "Yi Wang",
+   "Tianlong Chen",
+   "Zhangyang Wang",
+   "Chandrajit Bajaj"
+  ],
+  "published": "2021-04-22",
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "abs_url": "https://arxiv.org/abs/2104.11101",
+  "pdf_url": "https://arxiv.org/pdf/2104.11101",
+  "filename": "2104.11101_Learning_Transferable_3D_Adversarial_Cloaks_for_Deep_Trained_Detectors.pdf"
+ },
+ {
+  "category": "03_隐真_人员服装与贴片_PersonClothingPatch",
+  "arxiv_id": "2203.03373",
+  "title": "Adversarial Texture for Fooling Person Detectors in the Physical World",
+  "authors": [
+   "Zhanhao Hu",
+   "Siyuan Huang",
+   "Xiaopei Zhu",
+   "Fuchun Sun",
+   "Bo Zhang",
+   "Xiaolin Hu"
+  ],
+  "published": "2022-03-07",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2203.03373",
+  "pdf_url": "https://arxiv.org/pdf/2203.03373",
+  "filename": "2203.03373_Adversarial_Texture_for_Fooling_Person_Detectors_in_the_Physical_World.pdf"
+ },
+ {
+  "category": "03_隐真_人员服装与贴片_PersonClothingPatch",
+  "arxiv_id": "2307.01778",
+  "title": "Physically Realizable Natural-Looking Clothing Textures Evade Person Detectors via 3D Modeling",
+  "authors": [
+   "Zhanhao Hu",
+   "Wenda Chu",
+   "Xiaopei Zhu",
+   "Hui Zhang",
+   "Bo Zhang",
+   "Xiaolin Hu"
+  ],
+  "published": "2023-07-04",
+  "categories": [
+   "cs.CV",
+   "cs.AI",
+   "cs.CR"
+  ],
+  "abs_url": "https://arxiv.org/abs/2307.01778",
+  "pdf_url": "https://arxiv.org/pdf/2307.01778",
+  "filename": "2307.01778_Physically_Realizable_Natural_Looking_Clothing_Textures_Evade_Person_D.pdf"
+ },
+ {
+  "category": "03_隐真_人员服装与贴片_PersonClothingPatch",
+  "arxiv_id": "2208.06962",
+  "title": "InvisibiliTee: Angle-agnostic Cloaking from Person-Tracking Systems with a Tee",
+  "authors": [
+   "Yaxian Li",
+   "Bingqing Zhang",
+   "Guoping Zhao",
+   "Mingyu Zhang",
+   "Jiajun Liu",
+   "Ziwei Wang",
+   "Jirong Wen"
+  ],
+  "published": "2022-08-15",
+  "categories": [
+   "cs.CV",
+   "cs.LG"
+  ],
+  "abs_url": "https://arxiv.org/abs/2208.06962",
+  "pdf_url": "https://arxiv.org/pdf/2208.06962",
+  "filename": "2208.06962_InvisibiliTee_Angle_agnostic_Cloaking_from_Person_Tracking_Systems_wit.pdf"
+ },
+ {
+  "category": "03_隐真_人员服装与贴片_PersonClothingPatch",
+  "arxiv_id": "2305.11618",
+  "title": "DAP: A Dynamic Adversarial Patch for Evading Person Detectors",
+  "authors": [
+   "Amira Guesmi",
+   "Ruitian Ding",
+   "Muhammad Abdullah Hanif",
+   "Ihsen Alouani",
+   "Muhammad Shafique"
+  ],
+  "published": "2023-05-19",
+  "categories": [
+   "cs.CR",
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2305.11618",
+  "pdf_url": "https://arxiv.org/pdf/2305.11618",
+  "filename": "2305.11618_DAP_A_Dynamic_Adversarial_Patch_for_Evading_Person_Detectors.pdf"
+ },
+ {
+  "category": "03_隐真_人员服装与贴片_PersonClothingPatch",
+  "arxiv_id": "2608.06801",
+  "title": "AdvTiles: Physical Adversarial Camouflage Clothing against Person Detectors via Learnable Tiles",
+  "authors": [
+   "Jinlei Wang",
+   "Jiahuan Long",
+   "Mingkai Sun",
+   "Yafei Guo",
+   "Yuanhao Huang",
+   "Ming Wang",
+   "Junqi Wu",
+   "Jiacheng Hou",
+   "Hongbo Chen",
+   "Xingxing Wei",
+   "Tingsong Jiang",
+   "Wen Yao"
+  ],
+  "published": "2026-08-07",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2608.06801",
+  "pdf_url": "https://arxiv.org/pdf/2608.06801",
+  "filename": "2608.06801_AdvTiles_Physical_Adversarial_Camouflage_Clothing_against_Person_Detec.pdf"
+ },
+ {
+  "category": "03_隐真_人员服装与贴片_PersonClothingPatch",
+  "arxiv_id": "2510.17322",
+  "title": "A Single Set of Adversarial Clothes Breaks Multiple Defense Methods in the Physical World",
+  "authors": [
+   "Wei Zhang",
+   "Zhanhao Hu",
+   "Xiao Li",
+   "Xiaopei Zhu",
+   "Xiaolin Hu"
+  ],
+  "published": "2025-10-20",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2510.17322",
+  "pdf_url": "https://arxiv.org/pdf/2510.17322",
+  "filename": "2510.17322_A_Single_Set_of_Adversarial_Clothes_Breaks_Multiple_Defense_Methods_in.pdf"
+ },
+ {
+  "category": "03_隐真_人员服装与贴片_PersonClothingPatch",
+  "arxiv_id": "2501.05783",
+  "title": "UV-Attack: Physical-World Adversarial Attacks for Person Detection via Dynamic-NeRF-based UV Mapping",
+  "authors": [
+   "Yanjie Li",
+   "Kaisheng Liang",
+   "Bin Xiao"
+  ],
+  "published": "2025-01-10",
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "abs_url": "https://arxiv.org/abs/2501.05783",
+  "pdf_url": "https://arxiv.org/pdf/2501.05783",
+  "filename": "2501.05783_UV_Attack_Physical_World_Adversarial_Attacks_for_Person_Detection_via_.pdf"
+ },
+ {
+  "category": "03_隐真_人员服装与贴片_PersonClothingPatch",
+  "arxiv_id": "2307.08076",
+  "title": "Diffusion to Confusion: Naturalistic Adversarial Patch Generation Based on Diffusion Model for Object Detector",
+  "authors": [
+   "Shuo-Yen Lin",
+   "Ernie Chu",
+   "Che-Hsien Lin",
+   "Jun-Cheng Chen",
+   "Jia-Ching Wang"
+  ],
+  "published": "2023-07-16",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2307.08076",
+  "pdf_url": "https://arxiv.org/pdf/2307.08076",
+  "filename": "2307.08076_Diffusion_to_Confusion_Naturalistic_Adversarial_Patch_Generation_Based.pdf"
+ },
+ {
+  "category": "03_隐真_人员服装与贴片_PersonClothingPatch",
+  "arxiv_id": "2303.04238",
+  "title": "Patch of Invisibility: Naturalistic Physical Black-Box Adversarial Attacks on Object Detectors",
+  "authors": [
+   "Raz Lapid",
+   "Eylon Mizrahi",
+   "Moshe Sipper"
+  ],
+  "published": "2023-03-07",
+  "categories": [
+   "cs.CV",
+   "cs.AI",
+   "cs.NE"
+  ],
+  "abs_url": "https://arxiv.org/abs/2303.04238",
+  "pdf_url": "https://arxiv.org/pdf/2303.04238",
+  "filename": "2303.04238_Patch_of_Invisibility_Naturalistic_Physical_Black_Box_Adversarial_Atta.pdf"
+ },
+ {
+  "category": "03_隐真_人员服装与贴片_PersonClothingPatch",
+  "arxiv_id": "2412.01440",
+  "title": "BadPatch: Diffusion-Based Generation of Physical Adversarial Patches",
+  "authors": [
+   "Zhixiang Wang",
+   "Xingjun Ma",
+   "Yu-Gang Jiang"
+  ],
+  "published": "2024-12-02",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2412.01440",
+  "pdf_url": "https://arxiv.org/pdf/2412.01440",
+  "filename": "2412.01440_BadPatch_Diffusion_Based_Generation_of_Physical_Adversarial_Patches.pdf"
+ },
+ {
+  "category": "03_隐真_人员服装与贴片_PersonClothingPatch",
+  "arxiv_id": "2207.07347",
+  "title": "Feasibility of Inconspicuous GAN-generated Adversarial Patches against Object Detection",
+  "authors": [
+   "Svetlana Pavlitskaya",
+   "Bianca-Marina Codău",
+   "J. Marius Zöllner"
+  ],
+  "published": "2022-07-15",
+  "categories": [
+   "cs.CV",
+   "cs.LG"
+  ],
+  "abs_url": "https://arxiv.org/abs/2207.07347",
+  "pdf_url": "https://arxiv.org/pdf/2207.07347",
+  "filename": "2207.07347_Feasibility_of_Inconspicuous_GAN_generated_Adversarial_Patches_against.pdf"
+ },
+ {
+  "category": "03_隐真_人员服装与贴片_PersonClothingPatch",
+  "arxiv_id": "2312.16401",
+  "title": "Natural Adversarial Patch Generation Method Based on Latent Diffusion Model",
+  "authors": [
+   "Xianyi Chen",
+   "Fazhan Liu",
+   "Dong Jiang",
+   "Kai Yan"
+  ],
+  "published": "2023-12-27",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2312.16401",
+  "pdf_url": "https://arxiv.org/pdf/2312.16401",
+  "filename": "2312.16401_Natural_Adversarial_Patch_Generation_Method_Based_on_Latent_Diffusion_.pdf"
+ },
+ {
+  "category": "03_隐真_人员服装与贴片_PersonClothingPatch",
+  "arxiv_id": "2411.10498",
+  "title": "Prompt-Guided Environmentally Consistent Adversarial Patch",
+  "authors": [
+   "Chaoqun Li",
+   "Huanqian Yan",
+   "Lifeng Zhou",
+   "Tairan Chen",
+   "Zhuodong Liu",
+   "Hang Su"
+  ],
+  "published": "2024-11-15",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2411.10498",
+  "pdf_url": "https://arxiv.org/pdf/2411.10498",
+  "filename": "2411.10498_Prompt_Guided_Environmentally_Consistent_Adversarial_Patch.pdf"
+ },
+ {
+  "category": "03_隐真_人员服装与贴片_PersonClothingPatch",
+  "arxiv_id": "2012.12528",
+  "title": "The Translucent Patch: A Physical and Universal Attack on Object Detectors",
+  "authors": [
+   "Alon Zolfi",
+   "Moshe Kravchik",
+   "Yuval Elovici",
+   "Asaf Shabtai"
+  ],
+  "published": "2020-12-23",
+  "categories": [
+   "cs.CV",
+   "cs.CR",
+   "cs.LG"
+  ],
+  "abs_url": "https://arxiv.org/abs/2012.12528",
+  "pdf_url": "https://arxiv.org/pdf/2012.12528",
+  "filename": "2012.12528_The_Translucent_Patch_A_Physical_and_Universal_Attack_on_Object_Detect.pdf"
+ },
+ {
+  "category": "03_隐真_人员服装与贴片_PersonClothingPatch",
+  "arxiv_id": "2401.00148",
+  "title": "TPatch: A Triggered Physical Adversarial Patch",
+  "authors": [
+   "Wenjun Zhu",
+   "Xiaoyu Ji",
+   "Yushi Cheng",
+   "Shibo Zhang",
+   "Wenyuan Xu"
+  ],
+  "published": "2023-12-30",
+  "categories": [
+   "cs.CR",
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2401.00148",
+  "pdf_url": "https://arxiv.org/pdf/2401.00148",
+  "filename": "2401.00148_TPatch_A_Triggered_Physical_Adversarial_Patch.pdf"
+ },
+ {
+  "category": "03_隐真_人员服装与贴片_PersonClothingPatch",
+  "arxiv_id": "2312.17431",
+  "title": "MVPatch: More Vivid Patch for Adversarial Camouflaged Attacks on Object Detectors in the Physical World",
+  "authors": [
+   "Zheng Zhou",
+   "Hongbo Zhao",
+   "Ju Liu",
+   "Qiaosheng Zhang",
+   "Liwei Geng",
+   "Shuchang Lyu",
+   "Wenquan Feng"
+  ],
+  "published": "2023-12-29",
+  "categories": [
+   "cs.CR",
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2312.17431",
+  "pdf_url": "https://arxiv.org/pdf/2312.17431",
+  "filename": "2312.17431_MVPatch_More_Vivid_Patch_for_Adversarial_Camouflaged_Attacks_on_Object.pdf"
+ },
+ {
+  "category": "03_隐真_人员服装与贴片_PersonClothingPatch",
+  "arxiv_id": "2010.13070",
+  "title": "Dynamic Adversarial Patch for Evading Object Detection Models",
+  "authors": [
+   "Shahar Hoory",
+   "Tzvika Shapira",
+   "Asaf Shabtai",
+   "Yuval Elovici"
+  ],
+  "published": "2020-10-25",
+  "categories": [
+   "cs.CR",
+   "cs.CV",
+   "cs.LG"
+  ],
+  "abs_url": "https://arxiv.org/abs/2010.13070",
+  "pdf_url": "https://arxiv.org/pdf/2010.13070",
+  "filename": "2010.13070_Dynamic_Adversarial_Patch_for_Evading_Object_Detection_Models.pdf"
+ },
+ {
+  "category": "04_隐真_红外与跨模态_InfraredCrossModal",
+  "arxiv_id": "2101.08154",
+  "title": "Fooling thermal infrared pedestrian detectors in real world using small bulbs",
+  "authors": [
+   "Xiaopei Zhu",
+   "Xiao Li",
+   "Jianmin Li",
+   "Zheyao Wang",
+   "Xiaolin Hu"
+  ],
+  "published": "2021-01-20",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2101.08154",
+  "pdf_url": "https://arxiv.org/pdf/2101.08154",
+  "filename": "2101.08154_Fooling_thermal_infrared_pedestrian_detectors_in_real_world_using_smal.pdf"
+ },
+ {
+  "category": "04_隐真_红外与跨模态_InfraredCrossModal",
+  "arxiv_id": "2205.05909",
+  "title": "Infrared Invisible Clothing:Hiding from Infrared Detectors at Multiple Angles in Real World",
+  "authors": [
+   "Xiaopei Zhu",
+   "Zhanhao Hu",
+   "Siyuan Huang",
+   "Jianmin Li",
+   "Xiaolin Hu"
+  ],
+  "published": "2022-05-12",
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "abs_url": "https://arxiv.org/abs/2205.05909",
+  "pdf_url": "https://arxiv.org/pdf/2205.05909",
+  "filename": "2205.05909_Infrared_Invisible_Clothing_Hiding_from_Infrared_Detectors_at_Multiple.pdf"
+ },
+ {
+  "category": "04_隐真_红外与跨模态_InfraredCrossModal",
+  "arxiv_id": "2212.05709",
+  "title": "HOTCOLD Block: Fooling Thermal Infrared Detectors with a Novel Wearable Design",
+  "authors": [
+   "Hui Wei",
+   "Zhixiang Wang",
+   "Xuemei Jia",
+   "Yinqiang Zheng",
+   "Hao Tang",
+   "Shin'ichi Satoh",
+   "Zheng Wang"
+  ],
+  "published": "2022-12-12",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2212.05709",
+  "pdf_url": "https://arxiv.org/pdf/2212.05709",
+  "filename": "2212.05709_HOTCOLD_Block_Fooling_Thermal_Infrared_Detectors_with_a_Novel_Wearable.pdf"
+ },
+ {
+  "category": "04_隐真_红外与跨模态_InfraredCrossModal",
+  "arxiv_id": "2304.10712",
+  "title": "Adversarial Infrared Blocks: A Multi-view Black-box Attack to Thermal Infrared Detectors in Physical World",
+  "authors": [
+   "Chengyin Hu",
+   "Weiwen Shi",
+   "Tingsong Jiang",
+   "Wen Yao",
+   "Ling Tian",
+   "Xiaoqian Chen"
+  ],
+  "published": "2023-04-21",
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "abs_url": "https://arxiv.org/abs/2304.10712",
+  "pdf_url": "https://arxiv.org/pdf/2304.10712",
+  "filename": "2304.10712_Adversarial_Infrared_Blocks_A_Multi_view_Black_box_Attack_to_Thermal_I.pdf"
+ },
+ {
+  "category": "04_隐真_红外与跨模态_InfraredCrossModal",
+  "arxiv_id": "2303.13868",
+  "title": "Physically Adversarial Infrared Patches with Learnable Shapes and Locations",
+  "authors": [
+   "Wei Xingxing",
+   "Yu Jie",
+   "Huang Yao"
+  ],
+  "published": "2023-03-24",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2303.13868",
+  "pdf_url": "https://arxiv.org/pdf/2303.13868",
+  "filename": "2303.13868_Physically_Adversarial_Infrared_Patches_with_Learnable_Shapes_and_Loca.pdf"
+ },
+ {
+  "category": "04_隐真_红外与跨模态_InfraredCrossModal",
+  "arxiv_id": "2312.14217",
+  "title": "Adversarial Infrared Curves: An Attack on Infrared Pedestrian Detectors in the Physical World",
+  "authors": [
+   "Chengyin Hu",
+   "Weiwen Shi"
+  ],
+  "published": "2023-12-21",
+  "categories": [
+   "cs.CR",
+   "cs.AI",
+   "cs.LG",
+   "cs.NE"
+  ],
+  "abs_url": "https://arxiv.org/abs/2312.14217",
+  "pdf_url": "https://arxiv.org/pdf/2312.14217",
+  "filename": "2312.14217_Adversarial_Infrared_Curves_An_Attack_on_Infrared_Pedestrian_Detectors.pdf"
+ },
+ {
+  "category": "04_隐真_红外与跨模态_InfraredCrossModal",
+  "arxiv_id": "2403.03674",
+  "title": "Adversarial Infrared Geometry: Using Geometry to Perform Adversarial Attack against Infrared Pedestrian Detectors",
+  "authors": [
+   "Kalibinuer Tiliwalidi"
+  ],
+  "published": "2024-03-06",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2403.03674",
+  "pdf_url": "https://arxiv.org/pdf/2403.03674",
+  "filename": "2403.03674_Adversarial_Infrared_Geometry_Using_Geometry_to_Perform_Adversarial_At.pdf"
+ },
+ {
+  "category": "04_隐真_红外与跨模态_InfraredCrossModal",
+  "arxiv_id": "2407.01168",
+  "title": "Multi-View Black-Box Physical Attacks on Infrared Pedestrian Detectors Using Adversarial Infrared Grid",
+  "authors": [
+   "Kalibinuer Tiliwalidi",
+   "Chengyin Hu",
+   "Weiwen Shi"
+  ],
+  "published": "2024-07-01",
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "abs_url": "https://arxiv.org/abs/2407.01168",
+  "pdf_url": "https://arxiv.org/pdf/2407.01168",
+  "filename": "2407.01168_Multi_View_Black_Box_Physical_Attacks_on_Infrared_Pedestrian_Detectors.pdf"
+ },
+ {
+  "category": "04_隐真_红外与跨模态_InfraredCrossModal",
+  "arxiv_id": "2405.09924",
+  "title": "Infrared Adversarial Car Stickers",
+  "authors": [
+   "Xiaopei Zhu",
+   "Yuqiu Liu",
+   "Zhanhao Hu",
+   "Jianmin Li",
+   "Xiaolin Hu"
+  ],
+  "published": "2024-05-16",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2405.09924",
+  "pdf_url": "https://arxiv.org/pdf/2405.09924",
+  "filename": "2405.09924_Infrared_Adversarial_Car_Stickers.pdf"
+ },
+ {
+  "category": "04_隐真_红外与跨模态_InfraredCrossModal",
+  "arxiv_id": "2307.14682",
+  "title": "Unified Adversarial Patch for Visible-Infrared Cross-modal Attacks in the Physical World",
+  "authors": [
+   "Xingxing Wei",
+   "Yao Huang",
+   "Yitong Sun",
+   "Jie Yu"
+  ],
+  "published": "2023-07-27",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2307.14682",
+  "pdf_url": "https://arxiv.org/pdf/2307.14682",
+  "filename": "2307.14682_Unified_Adversarial_Patch_for_Visible_Infrared_Cross_modal_Attacks_in_.pdf"
+ },
+ {
+  "category": "04_隐真_红外与跨模态_InfraredCrossModal",
+  "arxiv_id": "2312.01789",
+  "title": "Two-stage optimized unified adversarial patch for attacking visible-infrared cross-modal detectors in the physical world",
+  "authors": [
+   "Chengyin Hu",
+   "Weiwen Shi"
+  ],
+  "published": "2023-12-04",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2312.01789",
+  "pdf_url": "https://arxiv.org/pdf/2312.01789",
+  "filename": "2312.01789_Two_stage_optimized_unified_adversarial_patch_for_attacking_visible_in.pdf"
+ },
+ {
+  "category": "04_隐真_红外与跨模态_InfraredCrossModal",
+  "arxiv_id": "2504.10888",
+  "title": "CDUPatch: Color-Driven Universal Adversarial Patch Attack for Dual-Modal Visible-Infrared Detectors",
+  "authors": [
+   "Jiahuan Long",
+   "Wen Yao",
+   "Tingsong Jiang",
+   "Chao Ma"
+  ],
+  "published": "2025-04-15",
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "abs_url": "https://arxiv.org/abs/2504.10888",
+  "pdf_url": "https://arxiv.org/pdf/2504.10888",
+  "filename": "2504.10888_CDUPatch_Color_Driven_Universal_Adversarial_Patch_Attack_for_Dual_Moda.pdf"
+ },
+ {
+  "category": "04_隐真_红外与跨模态_InfraredCrossModal",
+  "arxiv_id": "2605.04675",
+  "title": "Physical Adversarial Clothing Evades Visible-Thermal Detectors via Non-Overlapping RGB-T Pattern",
+  "authors": [
+   "Xiaopei Zhu",
+   "Guanning Zeng",
+   "Zhanhao Hu",
+   "Jun Zhu",
+   "Xiaolin Hu"
+  ],
+  "published": "2026-05-06",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2605.04675",
+  "pdf_url": "https://arxiv.org/pdf/2605.04675",
+  "filename": "2605.04675_Physical_Adversarial_Clothing_Evades_Visible_Thermal_Detectors_via_Non.pdf"
+ },
+ {
+  "category": "04_隐真_红外与跨模态_InfraredCrossModal",
+  "arxiv_id": "2605.17822",
+  "title": "Unleashing the Representational Power of Fourier Shapes for Attacking Infrared Object Detection",
+  "authors": [
+   "Yixing Yong",
+   "Jian Wang",
+   "Ming Lei",
+   "Lijun He",
+   "Fan Li"
+  ],
+  "published": "2026-05-18",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2605.17822",
+  "pdf_url": "https://arxiv.org/pdf/2605.17822",
+  "filename": "2605.17822_Unleashing_the_Representational_Power_of_Fourier_Shapes_for_Attacking_.pdf"
+ },
+ {
+  "category": "04_隐真_红外与跨模态_InfraredCrossModal",
+  "arxiv_id": "2604.06865",
+  "title": "Physical Adversarial Attacks on AI Surveillance Systems:Detection, Tracking, and Visible--Infrared Evasion",
+  "authors": [
+   "Miguel A. DelaCruz",
+   "Patricia Mae Santos",
+   "Rafael T. Navarro"
+  ],
+  "published": "2026-04-08",
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "abs_url": "https://arxiv.org/abs/2604.06865",
+  "pdf_url": "https://arxiv.org/pdf/2604.06865",
+  "filename": "2604.06865_Physical_Adversarial_Attacks_on_AI_Surveillance_Systems_Detection_Trac.pdf"
+ },
+ {
+  "category": "05_隐真_遥感与SAR_RemoteSensingSAR",
+  "arxiv_id": "2108.11765",
+  "title": "Physical Adversarial Attacks on an Aerial Imagery Object Detector",
+  "authors": [
+   "Andrew Du",
+   "Bo Chen",
+   "Tat-Jun Chin",
+   "Yee Wei Law",
+   "Michele Sasdelli",
+   "Ramesh Rajasegaran",
+   "Dillon Campbell"
+  ],
+  "published": "2021-08-26",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2108.11765",
+  "pdf_url": "https://arxiv.org/pdf/2108.11765",
+  "filename": "2108.11765_Physical_Adversarial_Attacks_on_an_Aerial_Imagery_Object_Detector.pdf"
+ },
+ {
+  "category": "05_隐真_遥感与SAR_RemoteSensingSAR",
+  "arxiv_id": "2008.13671",
+  "title": "Adversarial Patch Camouflage against Aerial Detection",
+  "authors": [
+   "Ajaya Adhikari",
+   "Richard den Hollander",
+   "Ioannis Tolios",
+   "Michael van Bekkum",
+   "Anneloes Bal",
+   "Stijn Hendriks",
+   "Maarten Kruithof",
+   "Dennis Gross",
+   "Nils Jansen",
+   "Guillermo Pérez",
+   "Kit Buurman",
+   "Stephan Raaijmakers"
+  ],
+  "published": "2020-08-31",
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "abs_url": "https://arxiv.org/abs/2008.13671",
+  "pdf_url": "https://arxiv.org/pdf/2008.13671",
+  "filename": "2008.13671_Adversarial_Patch_Camouflage_against_Aerial_Detection.pdf"
+ },
+ {
+  "category": "05_隐真_遥感与SAR_RemoteSensingSAR",
+  "arxiv_id": "2210.16765",
+  "title": "Benchmarking Adversarial Patch Against Aerial Detection",
+  "authors": [
+   "Jiawei Lian",
+   "Shaohui Mei",
+   "Shun Zhang",
+   "Mingyang Ma"
+  ],
+  "published": "2022-10-30",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2210.16765",
+  "pdf_url": "https://arxiv.org/pdf/2210.16765",
+  "filename": "2210.16765_Benchmarking_Adversarial_Patch_Against_Aerial_Detection.pdf"
+ },
+ {
+  "category": "05_隐真_遥感与SAR_RemoteSensingSAR",
+  "arxiv_id": "2206.12725",
+  "title": "Empirical Evaluation of Physical Adversarial Patch Attacks Against Overhead Object Detection Models",
+  "authors": [
+   "Gavin S. Hartnett",
+   "Li Ang Zhang",
+   "Caolionn O'Connell",
+   "Andrew J. Lohn",
+   "Jair Aguirre"
+  ],
+  "published": "2022-06-25",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2206.12725",
+  "pdf_url": "https://arxiv.org/pdf/2206.12725",
+  "filename": "2206.12725_Empirical_Evaluation_of_Physical_Adversarial_Patch_Attacks_Against_Ove.pdf"
+ },
+ {
+  "category": "05_隐真_遥感与SAR_RemoteSensingSAR",
+  "arxiv_id": "2207.02963",
+  "title": "The Weaknesses of Adversarial Camouflage in Overhead Imagery",
+  "authors": [
+   "Adam Van Etten"
+  ],
+  "published": "2022-07-06",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2207.02963",
+  "pdf_url": "https://arxiv.org/pdf/2207.02963",
+  "filename": "2207.02963_The_Weaknesses_of_Adversarial_Camouflage_in_Overhead_Imagery.pdf"
+ },
+ {
+  "category": "05_隐真_遥感与SAR_RemoteSensingSAR",
+  "arxiv_id": "2202.08892",
+  "title": "Developing Imperceptible Adversarial Patches to Camouflage Military Assets From Computer Vision Enabled Technologies",
+  "authors": [
+   "Chris Wise",
+   "Jo Plested"
+  ],
+  "published": "2022-02-17",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2202.08892",
+  "pdf_url": "https://arxiv.org/pdf/2202.08892",
+  "filename": "2202.08892_Developing_Imperceptible_Adversarial_Patches_to_Camouflage_Military_As.pdf"
+ },
+ {
+  "category": "05_隐真_遥感与SAR_RemoteSensingSAR",
+  "arxiv_id": "2405.07595",
+  "title": "Environmental Matching Attack Against Unmanned Aerial Vehicles Object Detection",
+  "authors": [
+   "Dehong Kong",
+   "Siyuan Liang",
+   "Wenqi Ren"
+  ],
+  "published": "2024-05-13",
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "abs_url": "https://arxiv.org/abs/2405.07595",
+  "pdf_url": "https://arxiv.org/pdf/2405.07595",
+  "filename": "2405.07595_Environmental_Matching_Attack_Against_Unmanned_Aerial_Vehicles_Object_.pdf"
+ },
+ {
+  "category": "05_隐真_遥感与SAR_RemoteSensingSAR",
+  "arxiv_id": "2412.16358",
+  "title": "Texture- and Shape-based Adversarial Attacks for Overhead Image Vehicle Detection",
+  "authors": [
+   "Mikael Yeghiazaryan",
+   "Sai Abhishek Siddhartha Namburu",
+   "Emily Kim",
+   "Stanislav Panev",
+   "Celso de Melo",
+   "Fernando De la Torre",
+   "Jessica K. Hodgins"
+  ],
+  "published": "2024-12-20",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2412.16358",
+  "pdf_url": "https://arxiv.org/pdf/2412.16358",
+  "filename": "2412.16358_Texture_and_Shape_based_Adversarial_Attacks_for_Overhead_Image_Vehicle.pdf"
+ },
+ {
+  "category": "05_隐真_遥感与SAR_RemoteSensingSAR",
+  "arxiv_id": "2606.00159",
+  "title": "Digital-to-Physical Transfer of Adversarial Patches for Aerial Vehicle Detection",
+  "authors": [
+   "Jung Heum Woo",
+   "Eun-Kyu Lee"
+  ],
+  "published": "2026-05-29",
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "abs_url": "https://arxiv.org/abs/2606.00159",
+  "pdf_url": "https://arxiv.org/pdf/2606.00159",
+  "filename": "2606.00159_Digital_to_Physical_Transfer_of_Adversarial_Patches_for_Aerial_Vehicle.pdf"
+ },
+ {
+  "category": "05_隐真_遥感与SAR_RemoteSensingSAR",
+  "arxiv_id": "2608.04559",
+  "title": "ColorFD: A Finite-Difference Guided Black-Box Physical Adversarial Attack for Remote Sensing Object Detection",
+  "authors": [
+   "Tiannuo Guo",
+   "Guhang Qiu",
+   "Yuzhen Xie",
+   "Rui Feng",
+   "Ligang Li",
+   "Deliang Xiang"
+  ],
+  "published": "2026-08-05",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2608.04559",
+  "pdf_url": "https://arxiv.org/pdf/2608.04559",
+  "filename": "2608.04559_ColorFD_A_Finite_Difference_Guided_Black_Box_Physical_Adversarial_Atta.pdf"
+ },
+ {
+  "category": "05_隐真_遥感与SAR_RemoteSensingSAR",
+  "arxiv_id": "2508.21472",
+  "title": "Adversarial Patch Attack for Ship Detection via Localized Augmentation",
+  "authors": [
+   "Chun Liu",
+   "Panpan Ding",
+   "Zheng Zheng",
+   "Hailong Wang",
+   "Bingqian Zhu",
+   "Tao Xu",
+   "Zhigang Han",
+   "Jiayao Wang"
+  ],
+  "published": "2025-08-29",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2508.21472",
+  "pdf_url": "https://arxiv.org/pdf/2508.21472",
+  "filename": "2508.21472_Adversarial_Patch_Attack_for_Ship_Detection_via_Localized_Augmentation.pdf"
+ },
+ {
+  "category": "05_隐真_遥感与SAR_RemoteSensingSAR",
+  "arxiv_id": "2403.05422",
+  "title": "EVD4UAV: An Altitude-Sensitive Benchmark to Evade Vehicle Detection in UAV",
+  "authors": [
+   "Huiming Sun",
+   "Jiacheng Guo",
+   "Zibo Meng",
+   "Tianyun Zhang",
+   "Jianwu Fang",
+   "Yuewei Lin",
+   "Hongkai Yu"
+  ],
+  "published": "2024-03-08",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2403.05422",
+  "pdf_url": "https://arxiv.org/pdf/2403.05422",
+  "filename": "2403.05422_EVD4UAV_An_Altitude_Sensitive_Benchmark_to_Evade_Vehicle_Detection_in_.pdf"
+ },
+ {
+  "category": "05_隐真_遥感与SAR_RemoteSensingSAR",
+  "arxiv_id": "2008.08281",
+  "title": "CCA: Exploring the Possibility of Contextual Camouflage Attack on Object Detection",
+  "authors": [
+   "Shengnan Hu",
+   "Yang Zhang",
+   "Sumit Laha",
+   "Ankit Sharma",
+   "Hassan Foroosh"
+  ],
+  "published": "2020-08-19",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2008.08281",
+  "pdf_url": "https://arxiv.org/pdf/2008.08281",
+  "filename": "2008.08281_CCA_Exploring_the_Possibility_of_Contextual_Camouflage_Attack_on_Objec.pdf"
+ },
+ {
+  "category": "05_隐真_遥感与SAR_RemoteSensingSAR",
+  "arxiv_id": "2112.01723",
+  "title": "Adversarial Attacks against a Satellite-borne Multispectral Cloud Detector",
+  "authors": [
+   "Andrew Du",
+   "Yee Wei Law",
+   "Michele Sasdelli",
+   "Bo Chen",
+   "Ken Clarke",
+   "Michael Brown",
+   "Tat-Jun Chin"
+  ],
+  "published": "2021-12-03",
+  "categories": [
+   "cs.CV",
+   "eess.IV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2112.01723",
+  "pdf_url": "https://arxiv.org/pdf/2112.01723",
+  "filename": "2112.01723_Adversarial_Attacks_against_a_Satellite_borne_Multispectral_Cloud_Dete.pdf"
+ },
+ {
+  "category": "05_隐真_遥感与SAR_RemoteSensingSAR",
+  "arxiv_id": "2209.04779",
+  "title": "Scattering Model Guided Adversarial Examples for SAR Target Recognition: Attack and Defense",
+  "authors": [
+   "Bowen Peng",
+   "Bo Peng",
+   "Jie Zhou",
+   "Jianyue Xie",
+   "Li Liu"
+  ],
+  "published": "2022-09-11",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2209.04779",
+  "pdf_url": "https://arxiv.org/pdf/2209.04779",
+  "filename": "2209.04779_Scattering_Model_Guided_Adversarial_Examples_for_SAR_Target_Recognitio.pdf"
+ },
+ {
+  "category": "05_隐真_遥感与SAR_RemoteSensingSAR",
+  "arxiv_id": "2312.02912",
+  "title": "Realistic Scatterer Based Adversarial Attacks on SAR Image Classifiers",
+  "authors": [
+   "Tian Ye",
+   "Rajgopal Kannan",
+   "Viktor Prasanna",
+   "Carl Busart",
+   "Lance Kaplan"
+  ],
+  "published": "2023-12-05",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2312.02912",
+  "pdf_url": "https://arxiv.org/pdf/2312.02912",
+  "filename": "2312.02912_Realistic_Scatterer_Based_Adversarial_Attacks_on_SAR_Image_Classifiers.pdf"
+ },
+ {
+  "category": "05_隐真_遥感与SAR_RemoteSensingSAR",
+  "arxiv_id": "2403.01210",
+  "title": "SAR-AE-SFP: SAR Imagery Adversarial Example in Real Physics domain with Target Scattering Feature Parameters",
+  "authors": [
+   "Jiahao Cui",
+   "Jiale Duan",
+   "Binyan Luo",
+   "Hang Cao",
+   "Wang Guo",
+   "Haifeng Li"
+  ],
+  "published": "2024-03-02",
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "abs_url": "https://arxiv.org/abs/2403.01210",
+  "pdf_url": "https://arxiv.org/pdf/2403.01210",
+  "filename": "2403.01210_SAR_AE_SFP_SAR_Imagery_Adversarial_Example_in_Real_Physics_domain_with.pdf"
+ },
+ {
+  "category": "05_隐真_遥感与SAR_RemoteSensingSAR",
+  "arxiv_id": "2511.03192",
+  "title": "SAAIPAA: Optimizing aspect-angles-invariant physical adversarial attacks on SAR target recognition models",
+  "authors": [
+   "Isar Lemeire",
+   "Yee Wei Law",
+   "Sang-Heon Lee",
+   "William Meakin",
+   "Tat-Jun Chin"
+  ],
+  "published": "2025-11-05",
+  "categories": [
+   "eess.IV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2511.03192",
+  "pdf_url": "https://arxiv.org/pdf/2511.03192",
+  "filename": "2511.03192_SAAIPAA_Optimizing_aspect_angles_invariant_physical_adversarial_attack.pdf"
+ },
+ {
+  "category": "05_隐真_遥感与SAR_RemoteSensingSAR",
+  "arxiv_id": "2604.00887",
+  "title": "Towards Physically Realizable Adversarial Attenuation Patch against SAR Object Detection",
+  "authors": [
+   "Yiming Zhang",
+   "Weibo Qin",
+   "Feng Wang"
+  ],
+  "published": "2026-04-01",
+  "categories": [
+   "cs.CV",
+   "cs.CR"
+  ],
+  "abs_url": "https://arxiv.org/abs/2604.00887",
+  "pdf_url": "https://arxiv.org/pdf/2604.00887",
+  "filename": "2604.00887_Towards_Physically_Realizable_Adversarial_Attenuation_Patch_against_SA.pdf"
+ },
+ {
+  "category": "05_隐真_遥感与SAR_RemoteSensingSAR",
+  "arxiv_id": "2601.10324",
+  "title": "SRAW-Attack: Space-Reweighted Adversarial Warping Attack for SAR Target Recognition",
+  "authors": [
+   "Yiming Zhang",
+   "Weibo Qin",
+   "Yuntian Liu",
+   "Feng Wang"
+  ],
+  "published": "2026-01-15",
+  "categories": [
+   "cs.CV",
+   "eess.IV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2601.10324",
+  "pdf_url": "https://arxiv.org/pdf/2601.10324",
+  "filename": "2601.10324_SRAW_Attack_Space_Reweighted_Adversarial_Warping_Attack_for_SAR_Target.pdf"
+ },
+ {
+  "category": "05_隐真_遥感与SAR_RemoteSensingSAR",
+  "arxiv_id": "2401.17038",
+  "title": "Towards Assessing the Synthetic-to-Measured Adversarial Vulnerability of SAR ATR",
+  "authors": [
+   "Bowen Peng",
+   "Bo Peng",
+   "Jingyuan Xia",
+   "Tianpeng Liu",
+   "Yongxiang Liu",
+   "Li Liu"
+  ],
+  "published": "2024-01-30",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2401.17038",
+  "pdf_url": "https://arxiv.org/pdf/2401.17038",
+  "filename": "2401.17038_Towards_Assessing_the_Synthetic_to_Measured_Adversarial_Vulnerability_.pdf"
+ },
+ {
+  "category": "05_隐真_遥感与SAR_RemoteSensingSAR",
+  "arxiv_id": "2407.07041",
+  "title": "Hiding Local Manipulations on SAR Images: a Counter-Forensic Attack",
+  "authors": [
+   "Sara Mandelli",
+   "Edoardo Daniele Cannas",
+   "Paolo Bestagini",
+   "Stefano Tebaldini",
+   "Stefano Tubaro"
+  ],
+  "published": "2024-07-09",
+  "categories": [
+   "cs.CV",
+   "cs.AI",
+   "cs.MM"
+  ],
+  "abs_url": "https://arxiv.org/abs/2407.07041",
+  "pdf_url": "https://arxiv.org/pdf/2407.07041",
+  "filename": "2407.07041_Hiding_Local_Manipulations_on_SAR_Images_a_Counter_Forensic_Attack.pdf"
+ },
+ {
+  "category": "06_隐真_自然伪装图像生成_CamouflageImageGeneration",
+  "arxiv_id": "2203.09845",
+  "title": "Location-Free Camouflage Generation Network",
+  "authors": [
+   "Yangyang Li",
+   "Wei Zhai",
+   "Yang Cao",
+   "Zheng-jun Zha"
+  ],
+  "published": "2022-03-18",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2203.09845",
+  "pdf_url": "https://arxiv.org/pdf/2203.09845",
+  "filename": "2203.09845_Location_Free_Camouflage_Generation_Network.pdf"
+ },
+ {
+  "category": "06_隐真_自然伪装图像生成_CamouflageImageGeneration",
+  "arxiv_id": "2304.05469",
+  "title": "CamDiff: Camouflage Image Augmentation via Diffusion Model",
+  "authors": [
+   "Xue-Jing Luo",
+   "Shuo Wang",
+   "Zongwei Wu",
+   "Christos Sakaridis",
+   "Yun Cheng",
+   "Deng-Ping Fan",
+   "Luc Van Gool"
+  ],
+  "published": "2023-04-11",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2304.05469",
+  "pdf_url": "https://arxiv.org/pdf/2304.05469",
+  "filename": "2304.05469_CamDiff_Camouflage_Image_Augmentation_via_Diffusion_Model.pdf"
+ },
+ {
+  "category": "06_隐真_自然伪装图像生成_CamouflageImageGeneration",
+  "arxiv_id": "2404.00292",
+  "title": "LAKE-RED: Camouflaged Images Generation by Latent Background Knowledge Retrieval-Augmented Diffusion",
+  "authors": [
+   "Pancheng Zhao",
+   "Peng Xu",
+   "Pengda Qin",
+   "Deng-Ping Fan",
+   "Zhicheng Zhang",
+   "Guoli Jia",
+   "Bowen Zhou",
+   "Jufeng Yang"
+  ],
+  "published": "2024-03-30",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2404.00292",
+  "pdf_url": "https://arxiv.org/pdf/2404.00292",
+  "filename": "2404.00292_LAKE_RED_Camouflaged_Images_Generation_by_Latent_Background_Knowledge_.pdf"
+ },
+ {
+  "category": "06_隐真_自然伪装图像生成_CamouflageImageGeneration",
+  "arxiv_id": "2308.06701",
+  "title": "Camouflaged Image Synthesis Is All You Need to Boost Camouflaged Detection",
+  "authors": [
+   "Haichao Zhang",
+   "Can Qin",
+   "Yu Yin",
+   "Yun Fu"
+  ],
+  "published": "2023-08-13",
+  "categories": [
+   "cs.CV",
+   "cs.AI",
+   "cs.LG"
+  ],
+  "abs_url": "https://arxiv.org/abs/2308.06701",
+  "pdf_url": "https://arxiv.org/pdf/2308.06701",
+  "filename": "2308.06701_Camouflaged_Image_Synthesis_Is_All_You_Need_to_Boost_Camouflaged_Detec.pdf"
+ },
+ {
+  "category": "06_隐真_自然伪装图像生成_CamouflageImageGeneration",
+  "arxiv_id": "2504.02180",
+  "title": "Foreground Focus: Enhancing Coherence and Fidelity in Camouflaged Image Generation",
+  "authors": [
+   "Pei-Chi Chen",
+   "Yi Yao",
+   "Chan-Feng Hsu",
+   "HongXia Xie",
+   "Hung-Jen Chen",
+   "Hong-Han Shuai",
+   "Wen-Huang Cheng"
+  ],
+  "published": "2025-04-02",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2504.02180",
+  "pdf_url": "https://arxiv.org/pdf/2504.02180",
+  "filename": "2504.02180_Foreground_Focus_Enhancing_Coherence_and_Fidelity_in_Camouflaged_Image.pdf"
+ },
+ {
+  "category": "06_隐真_自然伪装图像生成_CamouflageImageGeneration",
+  "arxiv_id": "2511.20218",
+  "title": "Text-guided Controllable Diffusion for Realistic Camouflage Images Generation",
+  "authors": [
+   "Yuhang Qian",
+   "Haiyan Chen",
+   "Wentong Li",
+   "Ningzhong Liu",
+   "Jie Qin"
+  ],
+  "published": "2025-11-25",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2511.20218",
+  "pdf_url": "https://arxiv.org/pdf/2511.20218",
+  "filename": "2511.20218_Text_guided_Controllable_Diffusion_for_Realistic_Camouflage_Images_Gen.pdf"
+ },
+ {
+  "category": "06_隐真_自然伪装图像生成_CamouflageImageGeneration",
+  "arxiv_id": "2512.22974",
+  "title": "RealCamo: Boosting Real Camouflage Synthesis with Layout Controls and Textual-Visual Guidance",
+  "authors": [
+   "Chunyuan Chen",
+   "Yunuo Cai",
+   "Shujuan Li",
+   "Weiyun Liang",
+   "Bin Wang",
+   "Jing Xu"
+  ],
+  "published": "2025-12-28",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2512.22974",
+  "pdf_url": "https://arxiv.org/pdf/2512.22974",
+  "filename": "2512.22974_RealCamo_Boosting_Real_Camouflage_Synthesis_with_Layout_Controls_and_T.pdf"
+ },
+ {
+  "category": "06_隐真_自然伪装图像生成_CamouflageImageGeneration",
+  "arxiv_id": "2601.01181",
+  "title": "GenCAMO: Scene-Graph Contextual Decoupling for Environment-aware and Mask-free Camouflage Image-Dense Annotation Generation",
+  "authors": [
+   "Chenglizhao Chen",
+   "Shaojiang Yuan",
+   "Xiaoxue Lu",
+   "Mengke Song",
+   "Jia Song",
+   "Zhenyu Wu",
+   "Wenfeng Song",
+   "Shuai Li"
+  ],
+  "published": "2026-01-03",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2601.01181",
+  "pdf_url": "https://arxiv.org/pdf/2601.01181",
+  "filename": "2601.01181_GenCAMO_Scene_Graph_Contextual_Decoupling_for_Environment_aware_and_Ma.pdf"
+ },
+ {
+  "category": "06_隐真_自然伪装图像生成_CamouflageImageGeneration",
+  "arxiv_id": "2607.17768",
+  "title": "To Blend In, First Decouple: Rethinking Camouflage Image Generation via Context-Decoupled Representations",
+  "authors": [
+   "Wenzhuang Wang",
+   "Yifan Zhao",
+   "Mingcan Ma",
+   "Yunlong Che",
+   "Haoran Chen",
+   "Ming Liu",
+   "Jia Li"
+  ],
+  "published": "2026-07-20",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2607.17768",
+  "pdf_url": "https://arxiv.org/pdf/2607.17768",
+  "filename": "2607.17768_To_Blend_In_First_Decouple_Rethinking_Camouflage_Image_Generation_via_.pdf"
+ },
+ {
+  "category": "06_隐真_自然伪装图像生成_CamouflageImageGeneration",
+  "arxiv_id": "2605.16515",
+  "title": "SeamCam: Quantifying Seamless Camouflage via Multi-Cue Visual Detectability",
+  "authors": [
+   "Amin Karimi Monsefi",
+   "Abolfazl Meyarian",
+   "Mridul Khurana",
+   "Shuheng Wang",
+   "Pouyan Navard",
+   "Cheng Zhang",
+   "Anuj Karpatne",
+   "Wei-Lun Chao",
+   "Rajiv Ramnath"
+  ],
+  "published": "2026-05-15",
+  "categories": [
+   "cs.CV",
+   "cs.LG"
+  ],
+  "abs_url": "https://arxiv.org/abs/2605.16515",
+  "pdf_url": "https://arxiv.org/pdf/2605.16515",
+  "filename": "2605.16515_SeamCam_Quantifying_Seamless_Camouflage_via_Multi_Cue_Visual_Detectabi.pdf"
+ },
+ {
+  "category": "06_隐真_自然伪装图像生成_CamouflageImageGeneration",
+  "arxiv_id": "2408.12086",
+  "title": "Unlocking Attributes' Contribution to Successful Camouflage: A Combined Textual and VisualAnalysis Strategy",
+  "authors": [
+   "Hong Zhang",
+   "Yixuan Lyu",
+   "Qian Yu",
+   "Hanyang Liu",
+   "Huimin Ma",
+   "Ding Yuan",
+   "Yifan Yang"
+  ],
+  "published": "2024-08-22",
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "abs_url": "https://arxiv.org/abs/2408.12086",
+  "pdf_url": "https://arxiv.org/pdf/2408.12086",
+  "filename": "2408.12086_Unlocking_Attributes_Contribution_to_Successful_Camouflage_A_Combined_.pdf"
+ },
+ {
+  "category": "06_隐真_自然伪装图像生成_CamouflageImageGeneration",
+  "arxiv_id": "2304.11793",
+  "title": "Coevolution of Camouflage",
+  "authors": [
+   "Craig Reynolds"
+  ],
+  "published": "2023-04-24",
+  "categories": [
+   "cs.GR",
+   "cs.CV",
+   "cs.NE"
+  ],
+  "abs_url": "https://arxiv.org/abs/2304.11793",
+  "pdf_url": "https://arxiv.org/pdf/2304.11793",
+  "filename": "2304.11793_Coevolution_of_Camouflage.pdf"
+ },
+ {
+  "category": "06_隐真_自然伪装图像生成_CamouflageImageGeneration",
+  "arxiv_id": "1906.07968",
+  "title": "Camouflage Design of Analysis Based on HSV Color Statistics and K-means Clustering",
+  "authors": [
+   "Xinyu Wei",
+   "Mengjia Zhou",
+   "Bernie Liu"
+  ],
+  "published": "2019-06-19",
+  "categories": [
+   "cs.GR"
+  ],
+  "abs_url": "https://arxiv.org/abs/1906.07968",
+  "pdf_url": "https://arxiv.org/pdf/1906.07968",
+  "filename": "1906.07968_Camouflage_Design_of_Analysis_Based_on_HSV_Color_Statistics_and_K_mean.pdf"
+ },
+ {
+  "category": "06_隐真_自然伪装图像生成_CamouflageImageGeneration",
+  "arxiv_id": "2009.09258",
+  "title": "Can You Spot the Chameleon? Adversarially Camouflaging Images from Co-Salient Object Detection",
+  "authors": [
+   "Ruijun Gao",
+   "Qing Guo",
+   "Felix Juefei-Xu",
+   "Hongkai Yu",
+   "Huazhu Fu",
+   "Wei Feng",
+   "Yang Liu",
+   "Song Wang"
+  ],
+  "published": "2020-09-19",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2009.09258",
+  "pdf_url": "https://arxiv.org/pdf/2009.09258",
+  "filename": "2009.09258_Can_You_Spot_the_Chameleon_Adversarially_Camouflaging_Images_from_Co_S.pdf"
+ },
+ {
+  "category": "06_隐真_自然伪装图像生成_CamouflageImageGeneration",
+  "arxiv_id": "2303.01734",
+  "title": "AdvART: Adversarial Art for Camouflaged Object Detection Attacks",
+  "authors": [
+   "Amira Guesmi",
+   "Ioan Marius Bilasco",
+   "Muhammad Shafique",
+   "Ihsen Alouani"
+  ],
+  "published": "2023-03-03",
+  "categories": [
+   "cs.CV",
+   "cs.CR"
+  ],
+  "abs_url": "https://arxiv.org/abs/2303.01734",
+  "pdf_url": "https://arxiv.org/pdf/2303.01734",
+  "filename": "2303.01734_AdvART_Adversarial_Art_for_Camouflaged_Object_Detection_Attacks.pdf"
+ },
+ {
+  "category": "06_隐真_自然伪装图像生成_CamouflageImageGeneration",
+  "arxiv_id": "2312.03817",
+  "title": "Diffusion Illusions: Hiding Images in Plain Sight",
+  "authors": [
+   "Ryan Burgert",
+   "Xiang Li",
+   "Abe Leite",
+   "Kanchana Ranasinghe",
+   "Michael S. Ryoo"
+  ],
+  "published": "2023-12-06",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2312.03817",
+  "pdf_url": "https://arxiv.org/pdf/2312.03817",
+  "filename": "2312.03817_Diffusion_Illusions_Hiding_Images_in_Plain_Sight.pdf"
+ },
+ {
+  "category": "07_隐真_图像隐藏与身份隐匿_ImageHidingIdentityCloak",
+  "arxiv_id": "2110.05689",
+  "title": "Hiding Images into Images with Real-world Robustness",
+  "authors": [
+   "Qichao Ying",
+   "Hang Zhou",
+   "Xianhan Zeng",
+   "Haisheng Xu",
+   "Zhenxing Qian",
+   "Xinpeng Zhang"
+  ],
+  "published": "2021-10-12",
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "abs_url": "https://arxiv.org/abs/2110.05689",
+  "pdf_url": "https://arxiv.org/pdf/2110.05689",
+  "filename": "2110.05689_Hiding_Images_into_Images_with_Real_world_Robustness.pdf"
+ },
+ {
+  "category": "07_隐真_图像隐藏与身份隐匿_ImageHidingIdentityCloak",
+  "arxiv_id": "2309.08987",
+  "title": "Invertible Mosaic Image Hiding Network for Very Large Capacity Image Steganography",
+  "authors": [
+   "Zihan Chen",
+   "Tianrui Liu",
+   "Jun-Jie Huang",
+   "Wentao Zhao",
+   "Xing Bi",
+   "Meng Wang"
+  ],
+  "published": "2023-09-16",
+  "categories": [
+   "cs.MM"
+  ],
+  "abs_url": "https://arxiv.org/abs/2309.08987",
+  "pdf_url": "https://arxiv.org/pdf/2309.08987",
+  "filename": "2309.08987_Invertible_Mosaic_Image_Hiding_Network_for_Very_Large_Capacity_Image_S.pdf"
+ },
+ {
+  "category": "07_隐真_图像隐藏与身份隐匿_ImageHidingIdentityCloak",
+  "arxiv_id": "2407.17155",
+  "title": "FIIH: Fully Invertible Image Hiding for Secure and Robust",
+  "authors": [
+   "Lang Huang",
+   "Lin Huo",
+   "Zheng Gan",
+   "Xinrong He"
+  ],
+  "published": "2024-07-24",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2407.17155",
+  "pdf_url": "https://arxiv.org/pdf/2407.17155",
+  "filename": "2407.17155_FIIH_Fully_Invertible_Image_Hiding_for_Secure_and_Robust.pdf"
+ },
+ {
+  "category": "07_隐真_图像隐藏与身份隐匿_ImageHidingIdentityCloak",
+  "arxiv_id": "2210.02257",
+  "title": "Hiding Images in Deep Probabilistic Models",
+  "authors": [
+   "Haoyu Chen",
+   "Linqi Song",
+   "Zhenxing Qian",
+   "Xinpeng Zhang",
+   "Kede Ma"
+  ],
+  "published": "2022-10-05",
+  "categories": [
+   "cs.CR",
+   "cs.CV",
+   "cs.MM"
+  ],
+  "abs_url": "https://arxiv.org/abs/2210.02257",
+  "pdf_url": "https://arxiv.org/pdf/2210.02257",
+  "filename": "2210.02257_Hiding_Images_in_Deep_Probabilistic_Models.pdf"
+ },
+ {
+  "category": "07_隐真_图像隐藏与身份隐匿_ImageHidingIdentityCloak",
+  "arxiv_id": "2410.10117",
+  "title": "StegaINR4MIH: steganography by implicit neural representation for multi-image hiding",
+  "authors": [
+   "Weina Dong",
+   "Jia Liu",
+   "Lifeng Chen",
+   "Wenquan Sun",
+   "Xiaozhong Pan",
+   "Yan Ke"
+  ],
+  "published": "2024-10-14",
+  "categories": [
+   "cs.CV",
+   "cs.CR"
+  ],
+  "abs_url": "https://arxiv.org/abs/2410.10117",
+  "pdf_url": "https://arxiv.org/pdf/2410.10117",
+  "filename": "2410.10117_StegaINR4MIH_steganography_by_implicit_neural_representation_for_multi.pdf"
+ },
+ {
+  "category": "07_隐真_图像隐藏与身份隐匿_ImageHidingIdentityCloak",
+  "arxiv_id": "2002.08327",
+  "title": "Fawkes: Protecting Privacy against Unauthorized Deep Learning Models",
+  "authors": [
+   "Shawn Shan",
+   "Emily Wenger",
+   "Jiayun Zhang",
+   "Huiying Li",
+   "Haitao Zheng",
+   "Ben Y. Zhao"
+  ],
+  "published": "2020-02-19",
+  "categories": [
+   "cs.CR",
+   "cs.CV",
+   "cs.LG",
+   "stat.ML"
+  ],
+  "abs_url": "https://arxiv.org/abs/2002.08327",
+  "pdf_url": "https://arxiv.org/pdf/2002.08327",
+  "filename": "2002.08327_Fawkes_Protecting_Privacy_against_Unauthorized_Deep_Learning_Models.pdf"
+ },
+ {
+  "category": "07_隐真_图像隐藏与身份隐匿_ImageHidingIdentityCloak",
+  "arxiv_id": "2101.07922",
+  "title": "LowKey: Leveraging Adversarial Attacks to Protect Social Media Users from Facial Recognition",
+  "authors": [
+   "Valeriia Cherepanova",
+   "Micah Goldblum",
+   "Harrison Foley",
+   "Shiyuan Duan",
+   "John Dickerson",
+   "Gavin Taylor",
+   "Tom Goldstein"
+  ],
+  "published": "2021-01-20",
+  "categories": [
+   "cs.CV",
+   "cs.CR",
+   "cs.LG"
+  ],
+  "abs_url": "https://arxiv.org/abs/2101.07922",
+  "pdf_url": "https://arxiv.org/pdf/2101.07922",
+  "filename": "2101.07922_LowKey_Leveraging_Adversarial_Attacks_to_Protect_Social_Media_Users_fr.pdf"
+ },
+ {
+  "category": "07_隐真_图像隐藏与身份隐匿_ImageHidingIdentityCloak",
+  "arxiv_id": "2401.01575",
+  "title": "Enhancing Generalization of Invisible Facial Privacy Cloak via Gradient Accumulation",
+  "authors": [
+   "Xuannan Liu",
+   "Yaoyao Zhong",
+   "Weihong Deng",
+   "Hongzhi Shi",
+   "Xingchen Cui",
+   "Yunfeng Yin",
+   "Dongchao Wen"
+  ],
+  "published": "2024-01-03",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2401.01575",
+  "pdf_url": "https://arxiv.org/pdf/2401.01575",
+  "filename": "2401.01575_Enhancing_Generalization_of_Invisible_Facial_Privacy_Cloak_via_Gradien.pdf"
+ },
+ {
+  "category": "07_隐真_图像隐藏与身份隐匿_ImageHidingIdentityCloak",
+  "arxiv_id": "2010.10242",
+  "title": "Ulixes: Facial Recognition Privacy with Adversarial Machine Learning",
+  "authors": [
+   "Thomas Cilloni",
+   "Wei Wang",
+   "Charles Walter",
+   "Charles Fleming"
+  ],
+  "published": "2020-10-20",
+  "categories": [
+   "cs.CV",
+   "cs.AI",
+   "cs.LG"
+  ],
+  "abs_url": "https://arxiv.org/abs/2010.10242",
+  "pdf_url": "https://arxiv.org/pdf/2010.10242",
+  "filename": "2010.10242_Ulixes_Facial_Recognition_Privacy_with_Adversarial_Machine_Learning.pdf"
+ },
+ {
+  "category": "07_隐真_图像隐藏与身份隐匿_ImageHidingIdentityCloak",
+  "arxiv_id": "2605.01217",
+  "title": "Asymmetric Invertible Threat: Learning Reversible Privacy Defense for Face Recognition",
+  "authors": [
+   "Jiabei Zhang",
+   "Ziyuan Yang",
+   "Andrew Beng Jin Teoh",
+   "Yi Zhang"
+  ],
+  "published": "2026-05-02",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2605.01217",
+  "pdf_url": "https://arxiv.org/pdf/2605.01217",
+  "filename": "2605.01217_Asymmetric_Invertible_Threat_Learning_Reversible_Privacy_Defense_for_F.pdf"
+ },
+ {
+  "category": "08_示假_假目标生成与幻影攻击_FabricationPhantom",
+  "arxiv_id": "1806.02299",
+  "title": "DPatch: An Adversarial Patch Attack on Object Detectors",
+  "authors": [
+   "Xin Liu",
+   "Huanrui Yang",
+   "Ziwei Liu",
+   "Linghao Song",
+   "Hai Li",
+   "Yiran Chen"
+  ],
+  "published": "2018-06-05",
+  "categories": [
+   "cs.CV",
+   "cs.CR",
+   "cs.LG"
+  ],
+  "abs_url": "https://arxiv.org/abs/1806.02299",
+  "pdf_url": "https://arxiv.org/pdf/1806.02299",
+  "filename": "1806.02299_DPatch_An_Adversarial_Patch_Attack_on_Object_Detectors.pdf"
+ },
+ {
+  "category": "08_示假_假目标生成与幻影攻击_FabricationPhantom",
+  "arxiv_id": "2004.04320",
+  "title": "TOG: Targeted Adversarial Objectness Gradient Attacks on Real-time Object Detection Systems",
+  "authors": [
+   "Ka-Ho Chow",
+   "Ling Liu",
+   "Mehmet Emre Gursoy",
+   "Stacey Truex",
+   "Wenqi Wei",
+   "Yanzhao Wu"
+  ],
+  "published": "2020-04-09",
+  "categories": [
+   "cs.LG",
+   "cs.CR",
+   "cs.CV",
+   "stat.ML"
+  ],
+  "abs_url": "https://arxiv.org/abs/2004.04320",
+  "pdf_url": "https://arxiv.org/pdf/2004.04320",
+  "filename": "2004.04320_TOG_Targeted_Adversarial_Objectness_Gradient_Attacks_on_Real_time_Obje.pdf"
+ },
+ {
+  "category": "08_示假_假目标生成与幻影攻击_FabricationPhantom",
+  "arxiv_id": "2212.06431",
+  "title": "Object-fabrication Targeted Attack for Object Detection",
+  "authors": [
+   "Xuchong Zhang",
+   "Changfeng Sun",
+   "Haoliang Han",
+   "Hongbin Sun"
+  ],
+  "published": "2022-12-13",
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "abs_url": "https://arxiv.org/abs/2212.06431",
+  "pdf_url": "https://arxiv.org/pdf/2212.06431",
+  "filename": "2212.06431_Object_fabrication_Targeted_Attack_for_Object_Detection.pdf"
+ },
+ {
+  "category": "08_示假_假目标生成与幻影攻击_FabricationPhantom",
+  "arxiv_id": "2005.09294",
+  "title": "Synthesizing Unrestricted False Positive Adversarial Objects Using Generative Models",
+  "authors": [
+   "Martin Kotuliak",
+   "Sandro E. Schoenborn",
+   "Andrei Dan"
+  ],
+  "published": "2020-05-19",
+  "categories": [
+   "cs.LG",
+   "cs.CR",
+   "cs.CV",
+   "stat.ML"
+  ],
+  "abs_url": "https://arxiv.org/abs/2005.09294",
+  "pdf_url": "https://arxiv.org/pdf/2005.09294",
+  "filename": "2005.09294_Synthesizing_Unrestricted_False_Positive_Adversarial_Objects_Using_Gen.pdf"
+ },
+ {
+  "category": "08_示假_假目标生成与幻影攻击_FabricationPhantom",
+  "arxiv_id": "1902.02067",
+  "title": "Daedalus: Breaking Non-Maximum Suppression in Object Detection via Adversarial Examples",
+  "authors": [
+   "Derui Wang",
+   "Chaoran Li",
+   "Sheng Wen",
+   "Qing-Long Han",
+   "Surya Nepal",
+   "Xiangyu Zhang",
+   "Yang Xiang"
+  ],
+  "published": "2019-02-06",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/1902.02067",
+  "pdf_url": "https://arxiv.org/pdf/1902.02067",
+  "filename": "1902.02067_Daedalus_Breaking_Non_Maximum_Suppression_in_Object_Detection_via_Adve.pdf"
+ },
+ {
+  "category": "08_示假_假目标生成与幻影攻击_FabricationPhantom",
+  "arxiv_id": "2205.13618",
+  "title": "Phantom Sponges: Exploiting Non-Maximum Suppression to Attack Deep Object Detectors",
+  "authors": [
+   "Avishag Shapira",
+   "Alon Zolfi",
+   "Luca Demetrio",
+   "Battista Biggio",
+   "Asaf Shabtai"
+  ],
+  "published": "2022-05-26",
+  "categories": [
+   "cs.CV",
+   "cs.CR",
+   "cs.LG"
+  ],
+  "abs_url": "https://arxiv.org/abs/2205.13618",
+  "pdf_url": "https://arxiv.org/pdf/2205.13618",
+  "filename": "2205.13618_Phantom_Sponges_Exploiting_Non_Maximum_Suppression_to_Attack_Deep_Obje.pdf"
+ },
+ {
+  "category": "08_示假_假目标生成与幻影攻击_FabricationPhantom",
+  "arxiv_id": "1812.10217",
+  "title": "Seeing isn't Believing: Practical Adversarial Attack Against Object Detectors",
+  "authors": [
+   "Yue Zhao",
+   "Hong Zhu",
+   "Ruigang Liang",
+   "Qintao Shen",
+   "Shengzhi Zhang",
+   "Kai Chen"
+  ],
+  "published": "2018-12-26",
+  "categories": [
+   "cs.CV",
+   "cs.CR"
+  ],
+  "abs_url": "https://arxiv.org/abs/1812.10217",
+  "pdf_url": "https://arxiv.org/pdf/1812.10217",
+  "filename": "1812.10217_Seeing_isn_t_Believing_Practical_Adversarial_Attack_Against_Object_Det.pdf"
+ },
+ {
+  "category": "08_示假_假目标生成与幻影攻击_FabricationPhantom",
+  "arxiv_id": "1807.07769",
+  "title": "Physical Adversarial Examples for Object Detectors",
+  "authors": [
+   "Kevin Eykholt",
+   "Ivan Evtimov",
+   "Earlence Fernandes",
+   "Bo Li",
+   "Amir Rahmati",
+   "Florian Tramer",
+   "Atul Prakash",
+   "Tadayoshi Kohno",
+   "Dawn Song"
+  ],
+  "published": "2018-07-20",
+  "categories": [
+   "cs.CR",
+   "cs.CV",
+   "cs.LG"
+  ],
+  "abs_url": "https://arxiv.org/abs/1807.07769",
+  "pdf_url": "https://arxiv.org/pdf/1807.07769",
+  "filename": "1807.07769_Physical_Adversarial_Examples_for_Object_Detectors.pdf"
+ },
+ {
+  "category": "08_示假_假目标生成与幻影攻击_FabricationPhantom",
+  "arxiv_id": "2511.08015",
+  "title": "Invisible Triggers, Visible Threats! Road-Style Adversarial Creation Attack for Visual 3D Detection in Autonomous Driving",
+  "authors": [
+   "Jian Wang",
+   "Lijun He",
+   "Yixing Yong",
+   "Haixia Bi",
+   "Fan Li"
+  ],
+  "published": "2025-11-11",
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "abs_url": "https://arxiv.org/abs/2511.08015",
+  "pdf_url": "https://arxiv.org/pdf/2511.08015",
+  "filename": "2511.08015_Invisible_Triggers_Visible_Threats_Road_Style_Adversarial_Creation_Att.pdf"
+ },
+ {
+  "category": "08_示假_假目标生成与幻影攻击_FabricationPhantom",
+  "arxiv_id": "2512.19711",
+  "title": "PHANTOM: PHysical ANamorphic Threats Obstructing Connected Vehicle Mobility",
+  "authors": [
+   "Md Nahid Hasan Shuvo",
+   "Moinul Hossain"
+  ],
+  "published": "2025-12-15",
+  "categories": [
+   "cs.CV",
+   "cs.AI",
+   "cs.CR",
+   "cs.LG"
+  ],
+  "abs_url": "https://arxiv.org/abs/2512.19711",
+  "pdf_url": "https://arxiv.org/pdf/2512.19711",
+  "filename": "2512.19711_PHANTOM_PHysical_ANamorphic_Threats_Obstructing_Connected_Vehicle_Mobi.pdf"
+ },
+ {
+  "category": "08_示假_假目标生成与幻影攻击_FabricationPhantom",
+  "arxiv_id": "1907.06826",
+  "title": "Adversarial Sensor Attack on LiDAR-based Perception in Autonomous Driving",
+  "authors": [
+   "Yulong Cao",
+   "Chaowei Xiao",
+   "Benjamin Cyr",
+   "Yimeng Zhou",
+   "Won Park",
+   "Sara Rampazzi",
+   "Qi Alfred Chen",
+   "Kevin Fu",
+   "Z. Morley Mao"
+  ],
+  "published": "2019-07-16",
+  "categories": [
+   "cs.CR",
+   "cs.CV",
+   "eess.SP",
+   "stat.ML"
+  ],
+  "abs_url": "https://arxiv.org/abs/1907.06826",
+  "pdf_url": "https://arxiv.org/pdf/1907.06826",
+  "filename": "1907.06826_Adversarial_Sensor_Attack_on_LiDAR_based_Perception_in_Autonomous_Driv.pdf"
+ },
+ {
+  "category": "08_示假_假目标生成与幻影攻击_FabricationPhantom",
+  "arxiv_id": "2303.09731",
+  "title": "Exorcising ''Wraith'': Protecting LiDAR-based Object Detector in Automated Driving System from Appearing Attacks",
+  "authors": [
+   "Qifan Xiao",
+   "Xudong Pan",
+   "Yifan Lu",
+   "Mi Zhang",
+   "Jiarun Dai",
+   "Min Yang"
+  ],
+  "published": "2023-03-17",
+  "categories": [
+   "cs.CR",
+   "cs.AI"
+  ],
+  "abs_url": "https://arxiv.org/abs/2303.09731",
+  "pdf_url": "https://arxiv.org/pdf/2303.09731",
+  "filename": "2303.09731_Exorcising_Wraith_Protecting_LiDAR_based_Object_Detector_in_Automated_.pdf"
+ },
+ {
+  "category": "08_示假_假目标生成与幻影攻击_FabricationPhantom",
+  "arxiv_id": "2309.01351",
+  "title": "Adv3D: Generating 3D Adversarial Examples for 3D Object Detection in Driving Scenarios with NeRF",
+  "authors": [
+   "Leheng Li",
+   "Qing Lian",
+   "Ying-Cong Chen"
+  ],
+  "published": "2023-09-04",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2309.01351",
+  "pdf_url": "https://arxiv.org/pdf/2309.01351",
+  "filename": "2309.01351_Adv3D_Generating_3D_Adversarial_Examples_for_3D_Object_Detection_in_Dr.pdf"
+ },
+ {
+  "category": "08_示假_假目标生成与幻影攻击_FabricationPhantom",
+  "arxiv_id": "2201.06192",
+  "title": "Fooling the Eyes of Autonomous Vehicles: Robust Physical Adversarial Examples Against Traffic Sign Recognition Systems",
+  "authors": [
+   "Wei Jia",
+   "Zhaojun Lu",
+   "Haichun Zhang",
+   "Zhenglin Liu",
+   "Jie Wang",
+   "Gang Qu"
+  ],
+  "published": "2022-01-17",
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "abs_url": "https://arxiv.org/abs/2201.06192",
+  "pdf_url": "https://arxiv.org/pdf/2201.06192",
+  "filename": "2201.06192_Fooling_the_Eyes_of_Autonomous_Vehicles_Robust_Physical_Adversarial_Ex.pdf"
+ },
+ {
+  "category": "08_示假_假目标生成与幻影攻击_FabricationPhantom",
+  "arxiv_id": "2104.06728",
+  "title": "Adversarial Sticker: A Stealthy Attack Method in the Physical World",
+  "authors": [
+   "Xingxing Wei",
+   "Ying Guo",
+   "Jie Yu"
+  ],
+  "published": "2021-04-14",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2104.06728",
+  "pdf_url": "https://arxiv.org/pdf/2104.06728",
+  "filename": "2104.06728_Adversarial_Sticker_A_Stealthy_Attack_Method_in_the_Physical_World.pdf"
+ },
+ {
+  "category": "08_示假_假目标生成与幻影攻击_FabricationPhantom",
+  "arxiv_id": "2512.00765",
+  "title": "The Outline of Deception: Physical Adversarial Attacks on Traffic Signs Using Edge Patches",
+  "authors": [
+   "Haojie Ji",
+   "Te Hu",
+   "Haowen Li",
+   "Long Jin",
+   "Chongshi Xin",
+   "Yuchi Yao",
+   "Jiarui Xiao"
+  ],
+  "published": "2025-11-30",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2512.00765",
+  "pdf_url": "https://arxiv.org/pdf/2512.00765",
+  "filename": "2512.00765_The_Outline_of_Deception_Physical_Adversarial_Attacks_on_Traffic_Signs.pdf"
+ },
+ {
+  "category": "08_示假_假目标生成与幻影攻击_FabricationPhantom",
+  "arxiv_id": "2409.12394",
+  "title": "The Fluorescent Veil: A Stealthy and Effective Physical Adversarial Patch Against Traffic Sign Recognition",
+  "authors": [
+   "Shuai Yuan",
+   "Xingshuo Han",
+   "Hongwei Li",
+   "Guowen Xu",
+   "Wenbo Jiang",
+   "Tao Ni",
+   "Qingchuan Zhao",
+   "Yuguang Fang"
+  ],
+  "published": "2024-09-19",
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "abs_url": "https://arxiv.org/abs/2409.12394",
+  "pdf_url": "https://arxiv.org/pdf/2409.12394",
+  "filename": "2409.12394_The_Fluorescent_Veil_A_Stealthy_and_Effective_Physical_Adversarial_Pat.pdf"
+ },
+ {
+  "category": "08_示假_假目标生成与幻影攻击_FabricationPhantom",
+  "arxiv_id": "2007.04137",
+  "title": "SLAP: Improving Physical Adversarial Examples with Short-Lived Adversarial Perturbations",
+  "authors": [
+   "Giulio Lovisotto",
+   "Henry Turner",
+   "Ivo Sluganovic",
+   "Martin Strohmeier",
+   "Ivan Martinovic"
+  ],
+  "published": "2020-07-08",
+  "categories": [
+   "cs.CV",
+   "cs.LG"
+  ],
+  "abs_url": "https://arxiv.org/abs/2007.04137",
+  "pdf_url": "https://arxiv.org/pdf/2007.04137",
+  "filename": "2007.04137_SLAP_Improving_Physical_Adversarial_Examples_with_Short_Lived_Adversar.pdf"
+ },
+ {
+  "category": "09_示假_遥感伪造与合成_RemoteSensingForgerySynthesis",
+  "arxiv_id": "2505.23283",
+  "title": "RSFAKE-1M: A Large-Scale Dataset for Detecting Diffusion-Generated Remote Sensing Forgeries",
+  "authors": [
+   "Zhihong Tan",
+   "Jiayi Wang",
+   "Huiying Shi",
+   "Binyuan Huang",
+   "Hongchen Wei",
+   "Zhenzhong Chen"
+  ],
+  "published": "2025-05-29",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2505.23283",
+  "pdf_url": "https://arxiv.org/pdf/2505.23283",
+  "filename": "2505.23283_RSFAKE_1M_A_Large_Scale_Dataset_for_Detecting_Diffusion_Generated_Remo.pdf"
+ },
+ {
+  "category": "09_示假_遥感伪造与合成_RemoteSensingForgerySynthesis",
+  "arxiv_id": "2506.20599",
+  "title": "SFNet: Fusion of Spatial and Frequency-Domain Features for Remote Sensing Image Forgery Detection",
+  "authors": [
+   "Ji Qi",
+   "Xinchang Zhang",
+   "Dingqi Ye",
+   "Yongjia Ruan",
+   "Xin Guo",
+   "Shaowen Wang",
+   "Haifeng Li"
+  ],
+  "published": "2025-06-25",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2506.20599",
+  "pdf_url": "https://arxiv.org/pdf/2506.20599",
+  "filename": "2506.20599_SFNet_Fusion_of_Spatial_and_Frequency_Domain_Features_for_Remote_Sensi.pdf"
+ },
+ {
+  "category": "09_示假_遥感伪造与合成_RemoteSensingForgerySynthesis",
+  "arxiv_id": "2608.04840",
+  "title": "Towards a satellite image manipulation and deepfake localization benchmark dataset",
+  "authors": [
+   "Jacob Arndt",
+   "Debvrat Varshney",
+   "Philipe Dias",
+   "Nivedita Nukavarapu"
+  ],
+  "published": "2026-08-05",
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "abs_url": "https://arxiv.org/abs/2608.04840",
+  "pdf_url": "https://arxiv.org/pdf/2608.04840",
+  "filename": "2608.04840_Towards_a_satellite_image_manipulation_and_deepfake_localization_bench.pdf"
+ },
+ {
+  "category": "09_示假_遥感伪造与合成_RemoteSensingForgerySynthesis",
+  "arxiv_id": "2205.01805",
+  "title": "Splicing Detection and Localization In Satellite Imagery Using Conditional GANs",
+  "authors": [
+   "Emily R. Bartusiak",
+   "Sri Kalyan Yarlagadda",
+   "David Güera",
+   "Paolo Bestagini",
+   "Stefano Tubaro",
+   "Fengqing M. Zhu",
+   "Edward J. Delp"
+  ],
+  "published": "2022-05-03",
+  "categories": [
+   "cs.CV",
+   "cs.LG",
+   "eess.IV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2205.01805",
+  "pdf_url": "https://arxiv.org/pdf/2205.01805",
+  "filename": "2205.01805_Splicing_Detection_and_Localization_In_Satellite_Imagery_Using_Conditi.pdf"
+ },
+ {
+  "category": "09_示假_遥感伪造与合成_RemoteSensingForgerySynthesis",
+  "arxiv_id": "2201.02409",
+  "title": "Amplitude SAR Imagery Splicing Localization",
+  "authors": [
+   "Edoardo Daniele Cannas",
+   "Nicolò Bonettini",
+   "Sara Mandelli",
+   "Paolo Bestagini",
+   "Stefano Tubaro"
+  ],
+  "published": "2022-01-07",
+  "categories": [
+   "eess.IV",
+   "cs.CV",
+   "eess.SP"
+  ],
+  "abs_url": "https://arxiv.org/abs/2201.02409",
+  "pdf_url": "https://arxiv.org/pdf/2201.02409",
+  "filename": "2201.02409_Amplitude_SAR_Imagery_Splicing_Localization.pdf"
+ },
+ {
+  "category": "09_示假_遥感伪造与合成_RemoteSensingForgerySynthesis",
+  "arxiv_id": "2412.02575",
+  "title": "Copy-Move Forgery Detection and Question Answering for Remote Sensing Image",
+  "authors": [
+   "Ze Zhang",
+   "Enyuan Zhao",
+   "Di Niu",
+   "Jie Nie",
+   "Xinyue Liang",
+   "Lei Huang"
+  ],
+  "published": "2024-12-03",
+  "categories": [
+   "cs.CV",
+   "cs.MM"
+  ],
+  "abs_url": "https://arxiv.org/abs/2412.02575",
+  "pdf_url": "https://arxiv.org/pdf/2412.02575",
+  "filename": "2412.02575_Copy_Move_Forgery_Detection_and_Question_Answering_for_Remote_Sensing_.pdf"
+ },
+ {
+  "category": "09_示假_遥感伪造与合成_RemoteSensingForgerySynthesis",
+  "arxiv_id": "2503.18104",
+  "title": "Challenging Dataset and Multi-modal Gated Mixture of Experts Model for Remote Sensing Copy-Move Forgery Understanding",
+  "authors": [
+   "Ze Zhang",
+   "Enyuan Zhao",
+   "Yi Jiang",
+   "Jie Nie",
+   "Xinyue Liang"
+  ],
+  "published": "2025-03-23",
+  "categories": [
+   "cs.MM"
+  ],
+  "abs_url": "https://arxiv.org/abs/2503.18104",
+  "pdf_url": "https://arxiv.org/pdf/2503.18104",
+  "filename": "2503.18104_Challenging_Dataset_and_Multi_modal_Gated_Mixture_of_Experts_Model_for.pdf"
+ },
+ {
+  "category": "09_示假_遥感伪造与合成_RemoteSensingForgerySynthesis",
+  "arxiv_id": "2404.07754",
+  "title": "Generating Synthetic Satellite Imagery With Deep-Learning Text-to-Image Models -- Technical Challenges and Implications for Monitoring and Verification",
+  "authors": [
+   "Tuong Vy Nguyen",
+   "Alexander Glaser",
+   "Felix Biessmann"
+  ],
+  "published": "2024-04-11",
+  "categories": [
+   "cs.CV",
+   "cs.AI",
+   "cs.HC",
+   "cs.LG"
+  ],
+  "abs_url": "https://arxiv.org/abs/2404.07754",
+  "pdf_url": "https://arxiv.org/pdf/2404.07754",
+  "filename": "2404.07754_Generating_Synthetic_Satellite_Imagery_With_Deep_Learning_Text_to_Imag.pdf"
+ },
+ {
+  "category": "09_示假_遥感伪造与合成_RemoteSensingForgerySynthesis",
+  "arxiv_id": "2312.03606",
+  "title": "DiffusionSat: A Generative Foundation Model for Satellite Imagery",
+  "authors": [
+   "Samar Khanna",
+   "Patrick Liu",
+   "Linqi Zhou",
+   "Chenlin Meng",
+   "Robin Rombach",
+   "Marshall Burke",
+   "David Lobell",
+   "Stefano Ermon"
+  ],
+  "published": "2023-12-06",
+  "categories": [
+   "cs.CV",
+   "cs.AI",
+   "cs.LG"
+  ],
+  "abs_url": "https://arxiv.org/abs/2312.03606",
+  "pdf_url": "https://arxiv.org/pdf/2312.03606",
+  "filename": "2312.03606_DiffusionSat_A_Generative_Foundation_Model_for_Satellite_Imagery.pdf"
+ },
+ {
+  "category": "09_示假_遥感伪造与合成_RemoteSensingForgerySynthesis",
+  "arxiv_id": "2309.02455",
+  "title": "RSDiff: Remote Sensing Image Generation from Text Using Diffusion Model",
+  "authors": [
+   "Ahmad Sebaq",
+   "Mohamed ElHelw"
+  ],
+  "published": "2023-09-03",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2309.02455",
+  "pdf_url": "https://arxiv.org/pdf/2309.02455",
+  "filename": "2309.02455_RSDiff_Remote_Sensing_Image_Generation_from_Text_Using_Diffusion_Model.pdf"
+ },
+ {
+  "category": "09_示假_遥感伪造与合成_RemoteSensingForgerySynthesis",
+  "arxiv_id": "2308.16648",
+  "title": "Generate Your Own Scotland: Satellite Image Generation Conditioned on Maps",
+  "authors": [
+   "Miguel Espinosa",
+   "Elliot J. Crowley"
+  ],
+  "published": "2023-08-31",
+  "categories": [
+   "cs.CV",
+   "cs.LG"
+  ],
+  "abs_url": "https://arxiv.org/abs/2308.16648",
+  "pdf_url": "https://arxiv.org/pdf/2308.16648",
+  "filename": "2308.16648_Generate_Your_Own_Scotland_Satellite_Image_Generation_Conditioned_on_M.pdf"
+ },
+ {
+  "category": "09_示假_遥感伪造与合成_RemoteSensingForgerySynthesis",
+  "arxiv_id": "2603.15484",
+  "title": "RSGen: Enhancing Layout-Driven Remote Sensing Image Generation with Diverse Edge Guidance",
+  "authors": [
+   "Xianbao Hou",
+   "Yonghao He",
+   "Zeyd Boukhers",
+   "John See",
+   "Hu Su",
+   "Wei Sui",
+   "Cong Yang"
+  ],
+  "published": "2026-03-16",
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "abs_url": "https://arxiv.org/abs/2603.15484",
+  "pdf_url": "https://arxiv.org/pdf/2603.15484",
+  "filename": "2603.15484_RSGen_Enhancing_Layout_Driven_Remote_Sensing_Image_Generation_with_Div.pdf"
+ },
+ {
+  "category": "09_示假_遥感伪造与合成_RemoteSensingForgerySynthesis",
+  "arxiv_id": "2505.12108",
+  "title": "EarthSynth: Generating Informative Earth Observation with Diffusion Models",
+  "authors": [
+   "Jiancheng Pan",
+   "Shiye Lei",
+   "Yuqian Fu",
+   "Jiahao Li",
+   "Yanxing Liu",
+   "Yuze Sun",
+   "Xiao He",
+   "Long Peng",
+   "Xiaomeng Huang",
+   "Bo Zhao"
+  ],
+  "published": "2025-05-17",
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "abs_url": "https://arxiv.org/abs/2505.12108",
+  "pdf_url": "https://arxiv.org/pdf/2505.12108",
+  "filename": "2505.12108_EarthSynth_Generating_Informative_Earth_Observation_with_Diffusion_Mod.pdf"
+ },
+ {
+  "category": "09_示假_遥感伪造与合成_RemoteSensingForgerySynthesis",
+  "arxiv_id": "2509.24875",
+  "title": "Environment-Aware Satellite Image Generation with Diffusion Models",
+  "authors": [
+   "Nikos Kostagiolas",
+   "Pantelis Georgiades",
+   "Yannis Panagakis",
+   "Mihalis A. Nicolaou"
+  ],
+  "published": "2025-09-29",
+  "categories": [
+   "cs.CV",
+   "cs.LG"
+  ],
+  "abs_url": "https://arxiv.org/abs/2509.24875",
+  "pdf_url": "https://arxiv.org/pdf/2509.24875",
+  "filename": "2509.24875_Environment_Aware_Satellite_Image_Generation_with_Diffusion_Models.pdf"
+ },
+ {
+  "category": "09_示假_遥感伪造与合成_RemoteSensingForgerySynthesis",
+  "arxiv_id": "2409.15331",
+  "title": "Electrooptical Image Synthesis from SAR Imagery Using Generative Adversarial Networks",
+  "authors": [
+   "Grant Rosario",
+   "David Noever"
+  ],
+  "published": "2024-09-07",
+  "categories": [
+   "cs.CV",
+   "cs.LG",
+   "eess.IV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2409.15331",
+  "pdf_url": "https://arxiv.org/pdf/2409.15331",
+  "filename": "2409.15331_Electrooptical_Image_Synthesis_from_SAR_Imagery_Using_Generative_Adver.pdf"
+ },
+ {
+  "category": "09_示假_遥感伪造与合成_RemoteSensingForgerySynthesis",
+  "arxiv_id": "2505.03844",
+  "title": "From Spaceborne to Airborne: SAR Image Synthesis Using Foundation Models for Multi-Scale Adaptation",
+  "authors": [
+   "Solene Debuysere",
+   "Nicolas Trouve",
+   "Nathan Letheule",
+   "Olivier Leveque",
+   "Elise Colin"
+  ],
+  "published": "2025-05-05",
+  "categories": [
+   "eess.IV",
+   "cs.AI",
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2505.03844",
+  "pdf_url": "https://arxiv.org/pdf/2505.03844",
+  "filename": "2505.03844_From_Spaceborne_to_Airborne_SAR_Image_Synthesis_Using_Foundation_Model.pdf"
+ },
+ {
+  "category": "09_示假_遥感伪造与合成_RemoteSensingForgerySynthesis",
+  "arxiv_id": "2104.03054",
+  "title": "Artificial and beneficial -- Exploiting artificial images for aerial vehicle detection",
+  "authors": [
+   "Immanuel Weber",
+   "Jens Bongartz",
+   "Ribana Roscher"
+  ],
+  "published": "2021-04-07",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2104.03054",
+  "pdf_url": "https://arxiv.org/pdf/2104.03054",
+  "filename": "2104.03054_Artificial_and_beneficial_Exploiting_artificial_images_for_aerial_vehi.pdf"
+ },
+ {
+  "category": "10_示假_深度伪造与图像篡改_DeepfakeForgery",
+  "arxiv_id": "2001.00179",
+  "title": "DeepFakes and Beyond: A Survey of Face Manipulation and Fake Detection",
+  "authors": [
+   "Ruben Tolosana",
+   "Ruben Vera-Rodriguez",
+   "Julian Fierrez",
+   "Aythami Morales",
+   "Javier Ortega-Garcia"
+  ],
+  "published": "2020-01-01",
+  "categories": [
+   "cs.CV",
+   "cs.MM"
+  ],
+  "abs_url": "https://arxiv.org/abs/2001.00179",
+  "pdf_url": "https://arxiv.org/pdf/2001.00179",
+  "filename": "2001.00179_DeepFakes_and_Beyond_A_Survey_of_Face_Manipulation_and_Fake_Detection.pdf"
+ },
+ {
+  "category": "10_示假_深度伪造与图像篡改_DeepfakeForgery",
+  "arxiv_id": "2004.11138",
+  "title": "The Creation and Detection of Deepfakes: A Survey",
+  "authors": [
+   "Yisroel Mirsky",
+   "Wenke Lee"
+  ],
+  "published": "2020-04-23",
+  "categories": [
+   "cs.CV",
+   "cs.LG",
+   "eess.IV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2004.11138",
+  "pdf_url": "https://arxiv.org/pdf/2004.11138",
+  "filename": "2004.11138_The_Creation_and_Detection_of_Deepfakes_A_Survey.pdf"
+ },
+ {
+  "category": "10_示假_深度伪造与图像篡改_DeepfakeForgery",
+  "arxiv_id": "2407.06174",
+  "title": "The Tug-of-War Between Deepfake Generation and Detection",
+  "authors": [
+   "Hannah Lee",
+   "Changyeon Lee",
+   "Kevin Farhat",
+   "Lin Qiu",
+   "Steve Geluso",
+   "Aerin Kim",
+   "Oren Etzioni"
+  ],
+  "published": "2024-07-08",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2407.06174",
+  "pdf_url": "https://arxiv.org/pdf/2407.06174",
+  "filename": "2407.06174_The_Tug_of_War_Between_Deepfake_Generation_and_Detection.pdf"
+ },
+ {
+  "category": "10_示假_深度伪造与图像篡改_DeepfakeForgery",
+  "arxiv_id": "2407.11566",
+  "title": "TGIF: Text-Guided Inpainting Forgery Dataset",
+  "authors": [
+   "Hannes Mareen",
+   "Dimitrios Karageorgiou",
+   "Glenn Van Wallendael",
+   "Peter Lambert",
+   "Symeon Papadopoulos"
+  ],
+  "published": "2024-07-16",
+  "categories": [
+   "cs.CV",
+   "cs.AI",
+   "cs.CR",
+   "cs.MM"
+  ],
+  "abs_url": "https://arxiv.org/abs/2407.11566",
+  "pdf_url": "https://arxiv.org/pdf/2407.11566",
+  "filename": "2407.11566_TGIF_Text_Guided_Inpainting_Forgery_Dataset.pdf"
+ },
+ {
+  "category": "10_示假_深度伪造与图像篡改_DeepfakeForgery",
+  "arxiv_id": "2403.18471",
+  "title": "DiffusionFace: Towards a Comprehensive Dataset for Diffusion-Based Face Forgery Analysis",
+  "authors": [
+   "Zhongxi Chen",
+   "Ke Sun",
+   "Ziyin Zhou",
+   "Xianming Lin",
+   "Xiaoshuai Sun",
+   "Liujuan Cao",
+   "Rongrong Ji"
+  ],
+  "published": "2024-03-27",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2403.18471",
+  "pdf_url": "https://arxiv.org/pdf/2403.18471",
+  "filename": "2403.18471_DiffusionFace_Towards_a_Comprehensive_Dataset_for_Diffusion_Based_Face.pdf"
+ },
+ {
+  "category": "10_示假_深度伪造与图像篡改_DeepfakeForgery",
+  "arxiv_id": "2401.13006",
+  "title": "CIMGEN: Controlled Image Manipulation by Finetuning Pretrained Generative Models on Limited Data",
+  "authors": [
+   "Chandrakanth Gudavalli",
+   "Erik Rosten",
+   "Lakshmanan Nataraj",
+   "Shivkumar Chandrasekaran",
+   "B. S. Manjunath"
+  ],
+  "published": "2024-01-23",
+  "categories": [
+   "cs.AI",
+   "cs.LG",
+   "eess.IV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2401.13006",
+  "pdf_url": "https://arxiv.org/pdf/2401.13006",
+  "filename": "2401.13006_CIMGEN_Controlled_Image_Manipulation_by_Finetuning_Pretrained_Generati.pdf"
+ },
+ {
+  "category": "10_示假_深度伪造与图像篡改_DeepfakeForgery",
+  "arxiv_id": "1911.12069",
+  "title": "SpoC: Spoofing Camera Fingerprints",
+  "authors": [
+   "Davide Cozzolino",
+   "Justus Thies",
+   "Andreas Rössler",
+   "Matthias Nießner",
+   "Luisa Verdoliva"
+  ],
+  "published": "2019-11-27",
+  "categories": [
+   "cs.CV",
+   "cs.CR",
+   "cs.LG",
+   "eess.IV"
+  ],
+  "abs_url": "https://arxiv.org/abs/1911.12069",
+  "pdf_url": "https://arxiv.org/pdf/1911.12069",
+  "filename": "1911.12069_SpoC_Spoofing_Camera_Fingerprints.pdf"
+ },
+ {
+  "category": "10_示假_深度伪造与图像篡改_DeepfakeForgery",
+  "arxiv_id": "2604.12443",
+  "title": "DiffusionPrint: Learning Generative Fingerprints for Diffusion-Based Inpainting Localization",
+  "authors": [
+   "Paschalis Giakoumoglou",
+   "Symeon Papadopoulos"
+  ],
+  "published": "2026-04-14",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2604.12443",
+  "pdf_url": "https://arxiv.org/pdf/2604.12443",
+  "filename": "2604.12443_DiffusionPrint_Learning_Generative_Fingerprints_for_Diffusion_Based_In.pdf"
+ },
+ {
+  "category": "10_示假_深度伪造与图像篡改_DeepfakeForgery",
+  "arxiv_id": "2511.13442",
+  "title": "Unlocking the Forgery Detection Potential of Vanilla MLLMs: A Novel Training-Free Pipeline",
+  "authors": [
+   "Rui Zuo",
+   "Qinyue Tong",
+   "Zhe-Ming Lu",
+   "Ziqian Lu"
+  ],
+  "published": "2025-11-17",
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "abs_url": "https://arxiv.org/abs/2511.13442",
+  "pdf_url": "https://arxiv.org/pdf/2511.13442",
+  "filename": "2511.13442_Unlocking_the_Forgery_Detection_Potential_of_Vanilla_MLLMs_A_Novel_Tra.pdf"
+ },
+ {
+  "category": "11_反制_伪装检测与防御_CounterDetectionDefense",
+  "arxiv_id": "2102.02956",
+  "title": "DetectorGuard: Provably Securing Object Detectors against Localized Patch Hiding Attacks",
+  "authors": [
+   "Chong Xiang",
+   "Prateek Mittal"
+  ],
+  "published": "2021-02-05",
+  "categories": [
+   "cs.CV",
+   "cs.CR",
+   "cs.LG"
+  ],
+  "abs_url": "https://arxiv.org/abs/2102.02956",
+  "pdf_url": "https://arxiv.org/pdf/2102.02956",
+  "filename": "2102.02956_DetectorGuard_Provably_Securing_Object_Detectors_against_Localized_Pat.pdf"
+ },
+ {
+  "category": "11_反制_伪装检测与防御_CounterDetectionDefense",
+  "arxiv_id": "2202.01811",
+  "title": "ObjectSeeker: Certifiably Robust Object Detection against Patch Hiding Attacks via Patch-agnostic Masking",
+  "authors": [
+   "Chong Xiang",
+   "Alexander Valtchanov",
+   "Saeed Mahloujifar",
+   "Prateek Mittal"
+  ],
+  "published": "2022-02-03",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2202.01811",
+  "pdf_url": "https://arxiv.org/pdf/2202.01811",
+  "filename": "2202.01811_ObjectSeeker_Certifiably_Robust_Object_Detection_against_Patch_Hiding_.pdf"
+ },
+ {
+  "category": "11_反制_伪装检测与防御_CounterDetectionDefense",
+  "arxiv_id": "2406.10285",
+  "title": "I Don't Know You, But I Can Catch You: Real-Time Defense against Diverse Adversarial Patches for Object Detectors",
+  "authors": [
+   "Zijin Lin",
+   "Yue Zhao",
+   "Kai Chen",
+   "Jinwen He"
+  ],
+  "published": "2024-06-12",
+  "categories": [
+   "cs.CR",
+   "cs.AI"
+  ],
+  "abs_url": "https://arxiv.org/abs/2406.10285",
+  "pdf_url": "https://arxiv.org/pdf/2406.10285",
+  "filename": "2406.10285_I_Don_t_Know_You_But_I_Can_Catch_You_Real_Time_Defense_against_Diverse.pdf"
+ },
+ {
+  "category": "11_反制_伪装检测与防御_CounterDetectionDefense",
+  "arxiv_id": "2509.04597",
+  "title": "DisPatch: Disarming Adversarial Patches in Object Detection with Diffusion Models",
+  "authors": [
+   "Jin Ma",
+   "Mohammed Aldeen",
+   "Christopher Salas",
+   "Feng Luo",
+   "Mashrur Chowdhury",
+   "Mert Pesé",
+   "Long Cheng"
+  ],
+  "published": "2025-09-04",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2509.04597",
+  "pdf_url": "https://arxiv.org/pdf/2509.04597",
+  "filename": "2509.04597_DisPatch_Disarming_Adversarial_Patches_in_Object_Detection_with_Diffus.pdf"
+ },
+ {
+  "category": "11_反制_伪装检测与防御_CounterDetectionDefense",
+  "arxiv_id": "2309.15519",
+  "title": "Defending Against Physical Adversarial Patch Attacks on Infrared Human Detection",
+  "authors": [
+   "Lukas Strack",
+   "Futa Waseda",
+   "Huy H. Nguyen",
+   "Yinqiang Zheng",
+   "Isao Echizen"
+  ],
+  "published": "2023-09-27",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2309.15519",
+  "pdf_url": "https://arxiv.org/pdf/2309.15519",
+  "filename": "2309.15519_Defending_Against_Physical_Adversarial_Patch_Attacks_on_Infrared_Human.pdf"
+ },
+ {
+  "category": "11_反制_伪装检测与防御_CounterDetectionDefense",
+  "arxiv_id": "2405.19179",
+  "title": "Model Agnostic Defense against Adversarial Patch Attacks on Object Detection in Unmanned Aerial Vehicles",
+  "authors": [
+   "Saurabh Pathak",
+   "Samridha Shrestha",
+   "Abdelrahman AlMahmoud"
+  ],
+  "published": "2024-05-29",
+  "categories": [
+   "cs.CV",
+   "cs.RO"
+  ],
+  "abs_url": "https://arxiv.org/abs/2405.19179",
+  "pdf_url": "https://arxiv.org/pdf/2405.19179",
+  "filename": "2405.19179_Model_Agnostic_Defense_against_Adversarial_Patch_Attacks_on_Object_Det.pdf"
+ },
+ {
+  "category": "11_反制_伪装检测与防御_CounterDetectionDefense",
+  "arxiv_id": "2607.21243",
+  "title": "Detectors Learn the Wrong Thing: Shortcut-Resistant Adversarial Training Against Physically Realizable Attacks",
+  "authors": [
+   "Yuanhao Huang",
+   "Yilong Ren",
+   "Jinlei Wang",
+   "Xuesong Bai",
+   "Zheng Zhang",
+   "Haiyang Yu"
+  ],
+  "published": "2026-07-23",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2607.21243",
+  "pdf_url": "https://arxiv.org/pdf/2607.21243",
+  "filename": "2607.21243_Detectors_Learn_the_Wrong_Thing_Shortcut_Resistant_Adversarial_Trainin.pdf"
+ },
+ {
+  "category": "11_反制_伪装检测与防御_CounterDetectionDefense",
+  "arxiv_id": "2603.25170",
+  "title": "Knowledge-Guided Adversarial Training for Infrared Object Detection via Thermal Radiation Modeling",
+  "authors": [
+   "Shiji Zhao",
+   "Shukun Xiong",
+   "Maoxun Yuan",
+   "Yao Huang",
+   "Ranjie Duan",
+   "Qing Guo",
+   "Jiansheng Chen",
+   "Haibin Duan",
+   "Xingxing Wei"
+  ],
+  "published": "2026-03-26",
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "abs_url": "https://arxiv.org/abs/2603.25170",
+  "pdf_url": "https://arxiv.org/pdf/2603.25170",
+  "filename": "2603.25170_Knowledge_Guided_Adversarial_Training_for_Infrared_Object_Detection_vi.pdf"
+ },
+ {
+  "category": "11_反制_伪装检测与防御_CounterDetectionDefense",
+  "arxiv_id": "2204.13973",
+  "title": "Using 3D Shadows to Detect Object Hiding Attacks on Autonomous Vehicle Perception",
+  "authors": [
+   "Zhongyuan Hau",
+   "Soteris Demetriou",
+   "Emil C. Lupu"
+  ],
+  "published": "2022-04-29",
+  "categories": [
+   "cs.CV",
+   "cs.CR"
+  ],
+  "abs_url": "https://arxiv.org/abs/2204.13973",
+  "pdf_url": "https://arxiv.org/pdf/2204.13973",
+  "filename": "2204.13973_Using_3D_Shadows_to_Detect_Object_Hiding_Attacks_on_Autonomous_Vehicle.pdf"
+ },
+ {
+  "category": "11_反制_伪装检测与防御_CounterDetectionDefense",
+  "arxiv_id": "2306.17431",
+  "title": "Defense against Adversarial Cloud Attack on Remote Sensing Salient Object Detection",
+  "authors": [
+   "Huiming Sun",
+   "Lan Fu",
+   "Jinlong Li",
+   "Qing Guo",
+   "Zibo Meng",
+   "Tianyun Zhang",
+   "Yuewei Lin",
+   "Hongkai Yu"
+  ],
+  "published": "2023-06-30",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2306.17431",
+  "pdf_url": "https://arxiv.org/pdf/2306.17431",
+  "filename": "2306.17431_Defense_against_Adversarial_Cloud_Attack_on_Remote_Sensing_Salient_Obj.pdf"
+ },
+ {
+  "category": "11_反制_伪装检测与防御_CounterDetectionDefense",
+  "arxiv_id": "2509.15753",
+  "title": "MCOD: The First Challenging Benchmark for Multispectral Camouflaged Object Detection",
+  "authors": [
+   "Yang Li",
+   "Tingfa Xu",
+   "Shuyan Bai",
+   "Peifu Liu",
+   "Jianan Li"
+  ],
+  "published": "2025-09-19",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2509.15753",
+  "pdf_url": "https://arxiv.org/pdf/2509.15753",
+  "filename": "2509.15753_MCOD_The_First_Challenging_Benchmark_for_Multispectral_Camouflaged_Obj.pdf"
+ },
+ {
+  "category": "11_反制_伪装检测与防御_CounterDetectionDefense",
+  "arxiv_id": "2601.03736",
+  "title": "HyperCOD: The First Challenging Benchmark and Baseline for Hyperspectral Camouflaged Object Detection",
+  "authors": [
+   "Shuyan Bai",
+   "Tingfa Xu",
+   "Peifu Liu",
+   "Yuhao Qiu",
+   "Huiyan Bai",
+   "Huan Chen",
+   "Yanyan Peng",
+   "Jianan Li"
+  ],
+  "published": "2026-01-07",
+  "categories": [
+   "cs.CV"
+  ],
+  "abs_url": "https://arxiv.org/abs/2601.03736",
+  "pdf_url": "https://arxiv.org/pdf/2601.03736",
+  "filename": "2601.03736_HyperCOD_The_First_Challenging_Benchmark_and_Baseline_for_Hyperspectra.pdf"
+ },
+ {
+  "category": "11_反制_伪装检测与防御_CounterDetectionDefense",
+  "arxiv_id": "2604.16582",
+  "title": "Camo-M3FD: A New Benchmark Dataset for Cross-Spectral Camouflaged Pedestrian Detection",
+  "authors": [
+   "Henry O. Velesaca",
+   "Andrea Mero",
+   "Guillermo A. Castillo",
+   "Angel D. Sappa"
+  ],
+  "published": "2026-04-17",
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "abs_url": "https://arxiv.org/abs/2604.16582",
+  "pdf_url": "https://arxiv.org/pdf/2604.16582",
+  "filename": "2604.16582_Camo_M3FD_A_New_Benchmark_Dataset_for_Cross_Spectral_Camouflaged_Pedes.pdf"
+ }
+]
